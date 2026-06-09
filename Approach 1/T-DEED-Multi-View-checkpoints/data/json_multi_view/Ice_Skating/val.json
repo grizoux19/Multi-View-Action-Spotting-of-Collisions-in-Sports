@@ -1,0 +1,467 @@
+[
+    {
+        "video": "Ice_Skating/Ice Skating Jan 13 2024 Camera 2 C",
+        "num_frames": 55363,
+        "fps": 29.997941004356402,
+        "events": [
+            {
+                "label": "player-ground",
+                "frame": 3141
+            },
+            {
+                "label": "player-ground",
+                "frame": 3469
+            },
+            {
+                "label": "player-ground",
+                "frame": 5799
+            },
+            {
+                "label": "player-ground",
+                "frame": 6735
+            },
+            {
+                "label": "player-ground",
+                "frame": 9355
+            },
+            {
+                "label": "player-ground",
+                "frame": 9424
+            },
+            {
+                "label": "player-ground",
+                "frame": 10143
+            },
+            {
+                "label": "player-ground",
+                "frame": 10575
+            },
+            {
+                "label": "player-ground",
+                "frame": 10719
+            },
+            {
+                "label": "player-ground",
+                "frame": 11444
+            },
+            {
+                "label": "player-ground",
+                "frame": 11930
+            },
+            {
+                "label": "player-ground",
+                "frame": 13065
+            },
+            {
+                "label": "player-ground",
+                "frame": 13149
+            },
+            {
+                "label": "player-ground",
+                "frame": 13659
+            },
+            {
+                "label": "player-ground",
+                "frame": 14524
+            },
+            {
+                "label": "player-ground",
+                "frame": 16834
+            },
+            {
+                "label": "player-player",
+                "frame": 18823
+            },
+            {
+                "label": "player-ground",
+                "frame": 19474
+            },
+            {
+                "label": "player-ground",
+                "frame": 19783
+            },
+            {
+                "label": "player-ground",
+                "frame": 20490
+            },
+            {
+                "label": "player-ground",
+                "frame": 20978
+            },
+            {
+                "label": "player-ground",
+                "frame": 22309
+            },
+            {
+                "label": "player-ground",
+                "frame": 22719
+            },
+            {
+                "label": "player-ground",
+                "frame": 22843
+            },
+            {
+                "label": "player-ground",
+                "frame": 23300
+            },
+            {
+                "label": "player-ground",
+                "frame": 23501
+            },
+            {
+                "label": "player-ground",
+                "frame": 23889
+            },
+            {
+                "label": "player-ground",
+                "frame": 24023
+            },
+            {
+                "label": "player-ground",
+                "frame": 24649
+            },
+            {
+                "label": "player-ground",
+                "frame": 24899
+            },
+            {
+                "label": "player-ground",
+                "frame": 25570
+            },
+            {
+                "label": "player-ground",
+                "frame": 25578
+            },
+            {
+                "label": "player-ground",
+                "frame": 26313
+            },
+            {
+                "label": "player-ground",
+                "frame": 26397
+            },
+            {
+                "label": "player-ground",
+                "frame": 27646
+            },
+            {
+                "label": "player-ground",
+                "frame": 28536
+            },
+            {
+                "label": "player-ground",
+                "frame": 28627
+            },
+            {
+                "label": "player-ground",
+                "frame": 28826
+            },
+            {
+                "label": "player-ground",
+                "frame": 29001
+            },
+            {
+                "label": "player-ground",
+                "frame": 29222
+            },
+            {
+                "label": "player-ground",
+                "frame": 29529
+            },
+            {
+                "label": "player-ground",
+                "frame": 29819
+            },
+            {
+                "label": "player-ground",
+                "frame": 29965
+            },
+            {
+                "label": "player-ground",
+                "frame": 30324
+            },
+            {
+                "label": "player-ground",
+                "frame": 30627
+            },
+            {
+                "label": "player-ground",
+                "frame": 31217
+            },
+            {
+                "label": "player-ground",
+                "frame": 31755
+            },
+            {
+                "label": "player-ground",
+                "frame": 31811
+            },
+            {
+                "label": "player-ground",
+                "frame": 32076
+            },
+            {
+                "label": "player-ground",
+                "frame": 32411
+            },
+            {
+                "label": "player-ground",
+                "frame": 32597
+            },
+            {
+                "label": "player-ground",
+                "frame": 32790
+            },
+            {
+                "label": "player-ground",
+                "frame": 33522
+            },
+            {
+                "label": "player-ground",
+                "frame": 33546
+            },
+            {
+                "label": "player-ground",
+                "frame": 33909
+            },
+            {
+                "label": "player-ground",
+                "frame": 34120
+            },
+            {
+                "label": "player-ground",
+                "frame": 34902
+            },
+            {
+                "label": "player-ground",
+                "frame": 35268
+            },
+            {
+                "label": "player-ground",
+                "frame": 35677
+            },
+            {
+                "label": "player-ground",
+                "frame": 36209
+            },
+            {
+                "label": "player-ground",
+                "frame": 36263
+            },
+            {
+                "label": "player-ground",
+                "frame": 36270
+            },
+            {
+                "label": "player-ground",
+                "frame": 36523
+            },
+            {
+                "label": "player-ground",
+                "frame": 36730
+            },
+            {
+                "label": "player-ground",
+                "frame": 37000
+            },
+            {
+                "label": "player-ground",
+                "frame": 37363
+            },
+            {
+                "label": "player-ground",
+                "frame": 37556
+            },
+            {
+                "label": "player-ground",
+                "frame": 37871
+            },
+            {
+                "label": "player-ground",
+                "frame": 38154
+            },
+            {
+                "label": "player-ground",
+                "frame": 38155
+            },
+            {
+                "label": "player-ground",
+                "frame": 38723
+            },
+            {
+                "label": "player-ground",
+                "frame": 39135
+            },
+            {
+                "label": "player-ground",
+                "frame": 39178
+            },
+            {
+                "label": "player-ground",
+                "frame": 39396
+            },
+            {
+                "label": "player-ground",
+                "frame": 39800
+            },
+            {
+                "label": "player-ground",
+                "frame": 39857
+            },
+            {
+                "label": "player-ground",
+                "frame": 41098
+            },
+            {
+                "label": "player-ground",
+                "frame": 41260
+            },
+            {
+                "label": "player-ground",
+                "frame": 42081
+            },
+            {
+                "label": "player-ground",
+                "frame": 43959
+            },
+            {
+                "label": "player-ground",
+                "frame": 44237
+            },
+            {
+                "label": "player-ground",
+                "frame": 44625
+            },
+            {
+                "label": "player-ground",
+                "frame": 44726
+            },
+            {
+                "label": "player-ground",
+                "frame": 45804
+            },
+            {
+                "label": "player-ground",
+                "frame": 46697
+            },
+            {
+                "label": "player-ground",
+                "frame": 46929
+            },
+            {
+                "label": "player-ground",
+                "frame": 46983
+            },
+            {
+                "label": "player-ground",
+                "frame": 47467
+            },
+            {
+                "label": "player-ground",
+                "frame": 47748
+            },
+            {
+                "label": "player-ground",
+                "frame": 47860
+            },
+            {
+                "label": "player-ground",
+                "frame": 47870
+            },
+            {
+                "label": "player-ground",
+                "frame": 47881
+            },
+            {
+                "label": "player-ground",
+                "frame": 47928
+            },
+            {
+                "label": "player-ground",
+                "frame": 47933
+            },
+            {
+                "label": "player-ground",
+                "frame": 48143
+            },
+            {
+                "label": "player-ground",
+                "frame": 48258
+            },
+            {
+                "label": "player-ground",
+                "frame": 48372
+            },
+            {
+                "label": "player-ground",
+                "frame": 48929
+            },
+            {
+                "label": "player-ground",
+                "frame": 49179
+            },
+            {
+                "label": "player-ground",
+                "frame": 49708
+            },
+            {
+                "label": "player-ground",
+                "frame": 49797
+            },
+            {
+                "label": "player-ground",
+                "frame": 49919
+            },
+            {
+                "label": "player-ground",
+                "frame": 50399
+            },
+            {
+                "label": "player-ground",
+                "frame": 50795
+            },
+            {
+                "label": "player-ground",
+                "frame": 51317
+            },
+            {
+                "label": "player-ground",
+                "frame": 51920
+            },
+            {
+                "label": "player-ground",
+                "frame": 52602
+            },
+            {
+                "label": "player-ground",
+                "frame": 53098
+            },
+            {
+                "label": "player-ground",
+                "frame": 53917
+            },
+            {
+                "label": "player-ground",
+                "frame": 54136
+            },
+            {
+                "label": "player-ground",
+                "frame": 54510
+            }
+        ],
+        "views": [
+            {
+                "video": "Ice_Skating/Ice Skating Jan 13 2024 Camera 2 C",
+                "is_ref": true,
+                "_fps": 29.997941004356402,
+                "offset": 0.0
+            },
+            {
+                "video": "Ice_Skating/Ice Skating Jan 13 2024 Camera 1 C",
+                "is_ref": false,
+                "_fps": 29.962059743182344,
+                "offset": 68.482
+            }
+        ]
+    }
+]

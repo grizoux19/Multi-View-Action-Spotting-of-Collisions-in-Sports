@@ -1,0 +1,35 @@
+wandb: Detected [huggingface_hub.inference] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai
+Dataset size: 500
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITtrain_MV
+data/ontario/train.json : 15 videos, 1040350 frames
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITval_MV
+data/ontario/val.json : 4 videos, 270815 frames
+Datasets have been loaded from previous versions correctly!
+Model params: 7989801
+  STGCN features: 3073058
+  Temporal: 4626176
+  Head: 771
+Traceback (most recent call last):
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/train_tdeed.py", line 395, in <module>
+    main(get_args())
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/train_tdeed.py", line 192, in main
+    model = TDEEDModel(args=args)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/model/model.py", line 372, in __init__
+    self._model.to(device)
+  File "/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1173, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 779, in _apply
+    module._apply(fn)
+  File "/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 804, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1159, in convert
+    return t.to(
+           ^^^^^
+  File "/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/cuda/__init__.py", line 293, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: No CUDA GPUs are available

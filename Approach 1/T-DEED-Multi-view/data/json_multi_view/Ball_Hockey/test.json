@@ -1,0 +1,391 @@
+[
+    {
+        "video": "Ball Hockey/Ball_Hockey_17_July_2024_9am_Camera_1 E",
+        "num_frames": 93973,
+        "fps": 29.983344890518712,
+        "events": [
+            {
+                "label": "player-equipment",
+                "frame": 11043
+            },
+            {
+                "label": "player-equipment",
+                "frame": 11221
+            },
+            {
+                "label": "player-equipment",
+                "frame": 11317
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12350
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12420
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12439
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12494
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12574
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12683
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12883
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12981
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13369
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13526
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13709
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13799
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13865
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14608
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14685
+            },
+            {
+                "label": "player-equipment",
+                "frame": 15351
+            },
+            {
+                "label": "player-equipment",
+                "frame": 15490
+            },
+            {
+                "label": "player-equipment",
+                "frame": 17226
+            },
+            {
+                "label": "player-equipment",
+                "frame": 17239
+            },
+            {
+                "label": "player-equipment",
+                "frame": 18099
+            },
+            {
+                "label": "player-equipment",
+                "frame": 18554
+            },
+            {
+                "label": "player-equipment",
+                "frame": 22157
+            },
+            {
+                "label": "player-equipment",
+                "frame": 23811
+            },
+            {
+                "label": "player-ground",
+                "frame": 28647
+            },
+            {
+                "label": "player-equipment",
+                "frame": 30027
+            },
+            {
+                "label": "player-equipment",
+                "frame": 31383
+            },
+            {
+                "label": "player-equipment",
+                "frame": 31446
+            },
+            {
+                "label": "player-equipment",
+                "frame": 31777
+            },
+            {
+                "label": "player-equipment",
+                "frame": 36702
+            },
+            {
+                "label": "player-equipment",
+                "frame": 37548
+            },
+            {
+                "label": "player-equipment",
+                "frame": 37587
+            },
+            {
+                "label": "player-equipment",
+                "frame": 37775
+            },
+            {
+                "label": "player-equipment",
+                "frame": 39476
+            },
+            {
+                "label": "player-equipment",
+                "frame": 40423
+            },
+            {
+                "label": "player-equipment",
+                "frame": 41827
+            },
+            {
+                "label": "player-equipment",
+                "frame": 43046
+            },
+            {
+                "label": "player-equipment",
+                "frame": 43126
+            },
+            {
+                "label": "player-equipment",
+                "frame": 47848
+            },
+            {
+                "label": "player-equipment",
+                "frame": 47970
+            },
+            {
+                "label": "player-equipment",
+                "frame": 48226
+            },
+            {
+                "label": "player-equipment",
+                "frame": 50198
+            },
+            {
+                "label": "player-equipment",
+                "frame": 50264
+            },
+            {
+                "label": "player-player",
+                "frame": 50891
+            },
+            {
+                "label": "player-equipment",
+                "frame": 52667
+            },
+            {
+                "label": "player-equipment",
+                "frame": 52738
+            },
+            {
+                "label": "player-equipment",
+                "frame": 54465
+            },
+            {
+                "label": "player-equipment",
+                "frame": 54535
+            },
+            {
+                "label": "player-equipment",
+                "frame": 57220
+            },
+            {
+                "label": "player-equipment",
+                "frame": 57391
+            },
+            {
+                "label": "player-equipment",
+                "frame": 57452
+            },
+            {
+                "label": "player-equipment",
+                "frame": 58259
+            },
+            {
+                "label": "player-equipment",
+                "frame": 58285
+            },
+            {
+                "label": "player-equipment",
+                "frame": 62276
+            },
+            {
+                "label": "player-equipment",
+                "frame": 62285
+            },
+            {
+                "label": "player-equipment",
+                "frame": 62390
+            },
+            {
+                "label": "player-equipment",
+                "frame": 63626
+            },
+            {
+                "label": "player-equipment",
+                "frame": 64294
+            },
+            {
+                "label": "player-equipment",
+                "frame": 65062
+            },
+            {
+                "label": "player-ground",
+                "frame": 65323
+            },
+            {
+                "label": "player-equipment",
+                "frame": 65953
+            },
+            {
+                "label": "player-equipment",
+                "frame": 66723
+            },
+            {
+                "label": "player-equipment",
+                "frame": 68985
+            },
+            {
+                "label": "player-equipment",
+                "frame": 69003
+            },
+            {
+                "label": "player-ground",
+                "frame": 71017
+            },
+            {
+                "label": "player-equipment",
+                "frame": 71238
+            },
+            {
+                "label": "player-equipment",
+                "frame": 71678
+            },
+            {
+                "label": "player-equipment",
+                "frame": 72499
+            },
+            {
+                "label": "player-equipment",
+                "frame": 73086
+            },
+            {
+                "label": "player-equipment",
+                "frame": 73336
+            },
+            {
+                "label": "player-equipment",
+                "frame": 73810
+            },
+            {
+                "label": "player-equipment",
+                "frame": 75347
+            },
+            {
+                "label": "player-equipment",
+                "frame": 76655
+            },
+            {
+                "label": "player-equipment",
+                "frame": 77229
+            },
+            {
+                "label": "player-equipment",
+                "frame": 78595
+            },
+            {
+                "label": "player-equipment",
+                "frame": 79052
+            },
+            {
+                "label": "player-equipment",
+                "frame": 79149
+            },
+            {
+                "label": "player-equipment",
+                "frame": 80714
+            },
+            {
+                "label": "player-equipment",
+                "frame": 81369
+            },
+            {
+                "label": "player-equipment",
+                "frame": 83044
+            },
+            {
+                "label": "player-equipment",
+                "frame": 83274
+            },
+            {
+                "label": "player-equipment",
+                "frame": 83285
+            },
+            {
+                "label": "player-equipment",
+                "frame": 85098
+            },
+            {
+                "label": "player-equipment",
+                "frame": 85122
+            },
+            {
+                "label": "player-equipment",
+                "frame": 85725
+            },
+            {
+                "label": "player-equipment",
+                "frame": 86393
+            },
+            {
+                "label": "player-equipment",
+                "frame": 86807
+            },
+            {
+                "label": "player-equipment",
+                "frame": 87659
+            },
+            {
+                "label": "player-equipment",
+                "frame": 88079
+            },
+            {
+                "label": "player-equipment",
+                "frame": 90102
+            }
+        ],
+        "views": [
+            {
+                "video": "Ball Hockey/Ball_Hockey_17_July_2024_9am_Camera_1 E",
+                "is_ref": true,
+                "_fps": 29.983344890518712,
+                "offset": 0.0
+            },
+            {
+                "video": "Ball Hockey/Ball_Hockey_17_July_2024_9am_Camera_2 E",
+                "is_ref": false,
+                "_fps": 29.999553473656007,
+                "offset": -1.421
+            }
+        ]
+    }
+]

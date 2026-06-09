@@ -1,0 +1,727 @@
+[
+    {
+        "video": "Karate/Karate 3 Camera1 Video 2024-01-25, 19 06 38 D",
+        "num_frames": 95424,
+        "fps": 29.983864945245028,
+        "events": [
+            {
+                "label": "player-player",
+                "frame": 134
+            },
+            {
+                "label": "player-player",
+                "frame": 225
+            },
+            {
+                "label": "player-player",
+                "frame": 662
+            },
+            {
+                "label": "player-player",
+                "frame": 1878
+            },
+            {
+                "label": "player-player",
+                "frame": 2135
+            },
+            {
+                "label": "player-player",
+                "frame": 2427
+            },
+            {
+                "label": "player-ground",
+                "frame": 2768
+            },
+            {
+                "label": "player-ground",
+                "frame": 2781
+            },
+            {
+                "label": "player-ground",
+                "frame": 2808
+            },
+            {
+                "label": "player-ground",
+                "frame": 2832
+            },
+            {
+                "label": "player-ground",
+                "frame": 2850
+            },
+            {
+                "label": "player-ground",
+                "frame": 2931
+            },
+            {
+                "label": "player-ground",
+                "frame": 2953
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4302
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4310
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4320
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4328
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4337
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4368
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4389
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4397
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4494
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4500
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4541
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4550
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4559
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4566
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4575
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4582
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4590
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4596
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4604
+            },
+            {
+                "label": "player-equipment",
+                "frame": 5471
+            },
+            {
+                "label": "player-equipment",
+                "frame": 5478
+            },
+            {
+                "label": "player-equipment",
+                "frame": 5483
+            },
+            {
+                "label": "player-player",
+                "frame": 5927
+            },
+            {
+                "label": "player-equipment",
+                "frame": 7673
+            },
+            {
+                "label": "player-equipment",
+                "frame": 8443
+            },
+            {
+                "label": "player-equipment",
+                "frame": 8703
+            },
+            {
+                "label": "player-ground",
+                "frame": 10914
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13532
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13539
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13545
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13550
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13557
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13868
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13875
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13891
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13927
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13933
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13944
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13950
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13984
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13990
+            },
+            {
+                "label": "player-equipment",
+                "frame": 13996
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14002
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14008
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14014
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14188
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14193
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14815
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14829
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14843
+            },
+            {
+                "label": "player-equipment",
+                "frame": 14890
+            },
+            {
+                "label": "player-equipment",
+                "frame": 15930
+            },
+            {
+                "label": "player-equipment",
+                "frame": 15941
+            },
+            {
+                "label": "player-equipment",
+                "frame": 15968
+            },
+            {
+                "label": "player-equipment",
+                "frame": 15975
+            },
+            {
+                "label": "player-player",
+                "frame": 16494
+            },
+            {
+                "label": "player-ground",
+                "frame": 16619
+            },
+            {
+                "label": "player-ground",
+                "frame": 16831
+            },
+            {
+                "label": "player-player",
+                "frame": 17675
+            },
+            {
+                "label": "player-ground",
+                "frame": 18422
+            },
+            {
+                "label": "player-ground",
+                "frame": 20389
+            },
+            {
+                "label": "player-ground",
+                "frame": 22257
+            },
+            {
+                "label": "player-player",
+                "frame": 27871
+            },
+            {
+                "label": "player-player",
+                "frame": 28008
+            },
+            {
+                "label": "player-player",
+                "frame": 28087
+            },
+            {
+                "label": "player-player",
+                "frame": 29849
+            },
+            {
+                "label": "player-player",
+                "frame": 29965
+            },
+            {
+                "label": "player-player",
+                "frame": 30013
+            },
+            {
+                "label": "player-player",
+                "frame": 30065
+            },
+            {
+                "label": "player-ground",
+                "frame": 36689
+            },
+            {
+                "label": "player-ground",
+                "frame": 36712
+            },
+            {
+                "label": "player-ground",
+                "frame": 36712
+            },
+            {
+                "label": "player-ground",
+                "frame": 36712
+            },
+            {
+                "label": "player-ground",
+                "frame": 36712
+            },
+            {
+                "label": "player-ground",
+                "frame": 36712
+            },
+            {
+                "label": "player-ground",
+                "frame": 36737
+            },
+            {
+                "label": "player-ground",
+                "frame": 36872
+            },
+            {
+                "label": "player-ground",
+                "frame": 36890
+            },
+            {
+                "label": "player-ground",
+                "frame": 36905
+            },
+            {
+                "label": "player-ground",
+                "frame": 36910
+            },
+            {
+                "label": "player-ground",
+                "frame": 36919
+            },
+            {
+                "label": "player-ground",
+                "frame": 36925
+            },
+            {
+                "label": "player-ground",
+                "frame": 39573
+            },
+            {
+                "label": "player-ground",
+                "frame": 40729
+            },
+            {
+                "label": "player-ground",
+                "frame": 40729
+            },
+            {
+                "label": "player-ground",
+                "frame": 40729
+            },
+            {
+                "label": "player-ground",
+                "frame": 40729
+            },
+            {
+                "label": "player-ground",
+                "frame": 40729
+            },
+            {
+                "label": "player-ground",
+                "frame": 40729
+            },
+            {
+                "label": "player-ground",
+                "frame": 42162
+            },
+            {
+                "label": "player-ground",
+                "frame": 42176
+            },
+            {
+                "label": "player-ground",
+                "frame": 42187
+            },
+            {
+                "label": "player-ground",
+                "frame": 42197
+            },
+            {
+                "label": "player-ground",
+                "frame": 42210
+            },
+            {
+                "label": "player-ground",
+                "frame": 42238
+            },
+            {
+                "label": "player-ground",
+                "frame": 42303
+            },
+            {
+                "label": "player-player",
+                "frame": 47668
+            },
+            {
+                "label": "player-ground",
+                "frame": 50737
+            },
+            {
+                "label": "player-ground",
+                "frame": 50741
+            },
+            {
+                "label": "player-ground",
+                "frame": 51589
+            },
+            {
+                "label": "player-ground",
+                "frame": 51860
+            },
+            {
+                "label": "player-ground",
+                "frame": 52511
+            },
+            {
+                "label": "player-ground",
+                "frame": 53759
+            },
+            {
+                "label": "player-ground",
+                "frame": 53785
+            },
+            {
+                "label": "player-ground",
+                "frame": 54342
+            },
+            {
+                "label": "player-ground",
+                "frame": 54366
+            },
+            {
+                "label": "player-player",
+                "frame": 57863
+            },
+            {
+                "label": "player-player",
+                "frame": 58038
+            },
+            {
+                "label": "player-player",
+                "frame": 58435
+            },
+            {
+                "label": "player-player",
+                "frame": 58558
+            },
+            {
+                "label": "player-player",
+                "frame": 58775
+            },
+            {
+                "label": "player-player",
+                "frame": 58793
+            },
+            {
+                "label": "player-player",
+                "frame": 58888
+            },
+            {
+                "label": "player-player",
+                "frame": 59130
+            },
+            {
+                "label": "player-player",
+                "frame": 59366
+            },
+            {
+                "label": "player-player",
+                "frame": 59433
+            },
+            {
+                "label": "player-player",
+                "frame": 60229
+            },
+            {
+                "label": "player-player",
+                "frame": 60588
+            },
+            {
+                "label": "player-player",
+                "frame": 60716
+            },
+            {
+                "label": "player-player",
+                "frame": 61056
+            },
+            {
+                "label": "player-player",
+                "frame": 61151
+            },
+            {
+                "label": "player-player",
+                "frame": 61648
+            },
+            {
+                "label": "player-player",
+                "frame": 64184
+            },
+            {
+                "label": "player-player",
+                "frame": 64277
+            },
+            {
+                "label": "player-player",
+                "frame": 64437
+            },
+            {
+                "label": "player-player",
+                "frame": 64480
+            },
+            {
+                "label": "player-player",
+                "frame": 64764
+            },
+            {
+                "label": "player-player",
+                "frame": 64814
+            },
+            {
+                "label": "player-player",
+                "frame": 64932
+            },
+            {
+                "label": "player-player",
+                "frame": 65898
+            },
+            {
+                "label": "player-player",
+                "frame": 66005
+            },
+            {
+                "label": "player-equipment",
+                "frame": 66050
+            },
+            {
+                "label": "player-player",
+                "frame": 66254
+            },
+            {
+                "label": "player-ground",
+                "frame": 66652
+            },
+            {
+                "label": "player-player",
+                "frame": 67845
+            },
+            {
+                "label": "player-player",
+                "frame": 67903
+            },
+            {
+                "label": "player-player",
+                "frame": 68126
+            },
+            {
+                "label": "player-player",
+                "frame": 68725
+            },
+            {
+                "label": "player-player",
+                "frame": 68758
+            },
+            {
+                "label": "player-player",
+                "frame": 68815
+            },
+            {
+                "label": "player-player",
+                "frame": 68887
+            },
+            {
+                "label": "player-player",
+                "frame": 69003
+            },
+            {
+                "label": "player-player",
+                "frame": 69189
+            },
+            {
+                "label": "player-player",
+                "frame": 70290
+            },
+            {
+                "label": "player-player",
+                "frame": 76524
+            },
+            {
+                "label": "player-player",
+                "frame": 76734
+            },
+            {
+                "label": "player-player",
+                "frame": 77372
+            },
+            {
+                "label": "player-player",
+                "frame": 80960
+            },
+            {
+                "label": "player-player",
+                "frame": 81892
+            },
+            {
+                "label": "player-player",
+                "frame": 82459
+            },
+            {
+                "label": "player-player",
+                "frame": 82516
+            },
+            {
+                "label": "player-player",
+                "frame": 82676
+            },
+            {
+                "label": "player-player",
+                "frame": 82907
+            },
+            {
+                "label": "player-player",
+                "frame": 83123
+            },
+            {
+                "label": "player-player",
+                "frame": 83292
+            },
+            {
+                "label": "player-player",
+                "frame": 83341
+            },
+            {
+                "label": "player-player",
+                "frame": 83445
+            },
+            {
+                "label": "player-player",
+                "frame": 85968
+            },
+            {
+                "label": "player-player",
+                "frame": 86003
+            },
+            {
+                "label": "player-player",
+                "frame": 86154
+            },
+            {
+                "label": "player-player",
+                "frame": 86286
+            },
+            {
+                "label": "player-player",
+                "frame": 88517
+            },
+            {
+                "label": "player-player",
+                "frame": 92590
+            }
+        ],
+        "views": [
+            {
+                "video": "Karate/Karate 3 Camera1 Video 2024-01-25, 19 06 38 D",
+                "is_ref": true,
+                "_fps": 29.983864945245028,
+                "offset": 0.0
+            },
+            {
+                "video": "Karate/Karate 3 Camera2 Video 2024-01-25 7 06 38 PM D",
+                "is_ref": false,
+                "_fps": 29.98386325509727,
+                "offset": 0.388
+            }
+        ]
+    }
+]

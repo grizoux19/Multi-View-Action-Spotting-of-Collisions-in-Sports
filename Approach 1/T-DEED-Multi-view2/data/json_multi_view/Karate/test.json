@@ -1,0 +1,243 @@
+[
+    {
+        "video": "Karate/Karate 2 Camera1 2024-01-18 IMG_2413 C",
+        "num_frames": 45177,
+        "fps": 29.98387214527016,
+        "events": [
+            {
+                "label": "player-equipment",
+                "frame": 151
+            },
+            {
+                "label": "player-equipment",
+                "frame": 227
+            },
+            {
+                "label": "player-equipment",
+                "frame": 227
+            },
+            {
+                "label": "player-equipment",
+                "frame": 376
+            },
+            {
+                "label": "player-equipment",
+                "frame": 460
+            },
+            {
+                "label": "player-equipment",
+                "frame": 680
+            },
+            {
+                "label": "player-equipment",
+                "frame": 798
+            },
+            {
+                "label": "player-equipment",
+                "frame": 887
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1157
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1203
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1256
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1321
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1384
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1531
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1593
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1666
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1742
+            },
+            {
+                "label": "player-equipment",
+                "frame": 1813
+            },
+            {
+                "label": "player-equipment",
+                "frame": 2754
+            },
+            {
+                "label": "player-equipment",
+                "frame": 2920
+            },
+            {
+                "label": "player-equipment",
+                "frame": 2999
+            },
+            {
+                "label": "player-equipment",
+                "frame": 3128
+            },
+            {
+                "label": "player-equipment",
+                "frame": 3213
+            },
+            {
+                "label": "player-equipment",
+                "frame": 3390
+            },
+            {
+                "label": "player-equipment",
+                "frame": 3457
+            },
+            {
+                "label": "player-equipment",
+                "frame": 3532
+            },
+            {
+                "label": "player-equipment",
+                "frame": 3604
+            },
+            {
+                "label": "player-equipment",
+                "frame": 3666
+            },
+            {
+                "label": "player-equipment",
+                "frame": 3951
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4020
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4098
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4188
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4263
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4704
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4789
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4861
+            },
+            {
+                "label": "player-equipment",
+                "frame": 4939
+            },
+            {
+                "label": "player-equipment",
+                "frame": 10153
+            },
+            {
+                "label": "player-equipment",
+                "frame": 10794
+            },
+            {
+                "label": "player-equipment",
+                "frame": 11203
+            },
+            {
+                "label": "player-equipment",
+                "frame": 11905
+            },
+            {
+                "label": "player-equipment",
+                "frame": 11999
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12091
+            },
+            {
+                "label": "player-equipment",
+                "frame": 12173
+            },
+            {
+                "label": "player-ground",
+                "frame": 40055
+            },
+            {
+                "label": "player-ground",
+                "frame": 40122
+            },
+            {
+                "label": "player-ground",
+                "frame": 40296
+            },
+            {
+                "label": "player-ground",
+                "frame": 40389
+            },
+            {
+                "label": "player-ground",
+                "frame": 41244
+            },
+            {
+                "label": "player-ground",
+                "frame": 41386
+            },
+            {
+                "label": "player-ground",
+                "frame": 43452
+            },
+            {
+                "label": "player-equipment",
+                "frame": 43487
+            },
+            {
+                "label": "player-ground",
+                "frame": 43528
+            },
+            {
+                "label": "player-ground",
+                "frame": 43548
+            },
+            {
+                "label": "player-ground",
+                "frame": 43668
+            }
+        ],
+        "views": [
+            {
+                "video": "Karate/Karate 2 Camera1 2024-01-18 IMG_2413 C",
+                "is_ref": true,
+                "_fps": 29.98387214527016,
+                "offset": 0.0
+            },
+            {
+                "video": "Karate/Karate 2 Camera2 2024-01-18 IMG_4460 C",
+                "is_ref": false,
+                "_fps": 29.983899613258753,
+                "offset": 0.54
+            }
+        ]
+    }
+]

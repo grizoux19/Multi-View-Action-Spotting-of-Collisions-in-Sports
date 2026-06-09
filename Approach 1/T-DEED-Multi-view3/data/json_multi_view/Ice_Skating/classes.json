@@ -1,0 +1,5 @@
+{
+    "player-player": 0,
+    "player-ground": 1,
+    "player-equipment": 2
+}

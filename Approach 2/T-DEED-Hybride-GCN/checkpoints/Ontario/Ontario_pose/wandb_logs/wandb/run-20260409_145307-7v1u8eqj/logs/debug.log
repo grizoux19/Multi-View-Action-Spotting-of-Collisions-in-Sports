@@ -1,0 +1,21 @@
+2026-04-09 14:53:07,565 INFO    MainThread:17080 [wandb_setup.py:_flush():81] Current SDK version is 0.25.1
+2026-04-09 14:53:07,565 INFO    MainThread:17080 [wandb_setup.py:_flush():81] Configure stats pid to 17080
+2026-04-09 14:53:07,565 INFO    MainThread:17080 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-04-09 14:53:07,565 INFO    MainThread:17080 [wandb_init.py:setup_run_log_directory():717] Logging user logs to checkpoints\Ontario\Ontario_pose\wandb_logs\wandb\run-20260409_145307-7v1u8eqj\logs\debug.log
+2026-04-09 14:53:07,566 INFO    MainThread:17080 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to checkpoints\Ontario\Ontario_pose\wandb_logs\wandb\run-20260409_145307-7v1u8eqj\logs\debug-internal.log
+2026-04-09 14:53:07,566 INFO    MainThread:17080 [wandb_init.py:init():844] calling init triggers
+2026-04-09 14:53:07,567 INFO    MainThread:17080 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'model': 'Ontario_pose', 'acc_grad_iter': 1, 'seed': 1, 'frame_dir': '', 'save_dir': 'checkpoints/Ontario/Ontario_pose', 'store_dir': 'store/Ontario', 'store_mode': 'load', 'batch_size': 8, 'clip_len': 50, 'crop_dim': None, 'dataset': 'ontario', 'radi_displacement': 0, 'epoch_num_frames': 25000, 'feature_arch': 'ctrgcn', 'learning_rate': 0.001, 'mixup': False, 'modality': 'pose', 'num_classes': 3, 'num_epochs': 30, 'warm_up_epochs': 3, 'start_val_epoch': 10, 'temporal_arch': 'ed_sgp_mixer', 'n_layers': 2, 'sgp_ks': 7, 'sgp_r': 4, 'only_test': False, 'criterion': 'loss', 'num_workers': 4, 'pretrain': None, 'pose_dir': 'features', 'max_players': 20, 'num_joints': 17, 'pose_in_channels': 2, 'gcn_layers': 4, 'gcn_base_channels': 64, 'gcn_out_channels': 256, 'pool_mode': 'max', 'depth_dir': 'features/mean_depths.pt', 'video_width': 1920, 'video_height': 1080, 'inter_player_threshold': 0.5, '_wandb': {}}
+2026-04-09 14:53:07,567 INFO    MainThread:17080 [wandb_init.py:init():892] starting backend
+2026-04-09 14:53:09,908 INFO    MainThread:17080 [wandb_init.py:init():895] sending inform_init request
+2026-04-09 14:53:09,944 INFO    MainThread:17080 [wandb_init.py:init():903] backend started and connected
+2026-04-09 14:53:09,947 INFO    MainThread:17080 [wandb_init.py:init():973] updated telemetry
+2026-04-09 14:53:10,034 INFO    MainThread:17080 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-04-09 14:53:10,731 INFO    MainThread:17080 [wandb_init.py:init():1042] starting run threads in backend
+2026-04-09 14:53:10,921 INFO    MainThread:17080 [wandb_run.py:_console_start():2524] atexit reg
+2026-04-09 14:53:10,921 INFO    MainThread:17080 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-04-09 14:53:10,921 INFO    MainThread:17080 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-04-09 14:53:10,922 INFO    MainThread:17080 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-04-09 14:53:10,931 INFO    MainThread:17080 [wandb_init.py:init():1082] run started, returning control to user process
+2026-04-09 15:25:27,222 INFO    wandb-AsyncioManager-main:17080 [service_client.py:_forward_responses():134] Reached EOF.
+2026-04-09 15:25:27,223 INFO    wandb-AsyncioManager-main:17080 [mailbox.py:close():155] Closing mailbox, abandoning 1 handles.

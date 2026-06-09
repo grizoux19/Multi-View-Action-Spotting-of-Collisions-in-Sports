@@ -1,0 +1,567 @@
+wandb: Detected [huggingface_hub.inference] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai
+Dataset size: 500
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITtrain_MV
+data/ontario/train.json : 15 videos, 1040350 frames
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITval_MV
+data/ontario/val.json : 4 videos, 270815 frames
+Datasets have been loaded from previous versions correctly!
+Model params: 7989286
+  STGCN features: 3073058
+  Temporal: 4626176
+  Head: 771
+Using Linear Warmup (3) + Cosine Annealing LR (47)
+START TRAINING EPOCHS
+  0%|          | 0/63 [00:00<?, ?it/s]/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:143: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+
+[STGCN → InterPlayerGCN (thr=3.0)] Encoded vector shape: torch.Size([16, 100, 256])
+[STGCN] Node features (before pool): torch.Size([16, 100, 30, 256])
+[STGCN] pos3d player 0 frame 0: X=-5.798m  Y=-4.032m  Z=48.500m
+[STGCN] Valid players/frame (batch 0): [2, 2, 2, 2, 2, 2, 2, 2, 2, 2]...
+  warnings.warn("Detected call of `lr_scheduler.step()` before `optimizer.step()`. "
+100%|██████████| 63/63 [02:10<00:00,  2.08s/it] 
+100%|██████████| 16/16 [00:33<00:00,  2.12s/it]
+
+[Epoch 0] Train loss: 1.40534 Val loss: 0.82246
+Time train: 2min 10.82sec
+Time val: 0min 33.9sec
+100%|██████████| 63/63 [02:12<00:00,  2.11s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.93s/it]
+[Epoch 1] Train loss: 0.95372 Val loss: 0.80305
+Time train: 2min 12.9sec
+Time val: 0min 30.89sec
+100%|██████████| 63/63 [02:18<00:00,  2.20s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.88s/it]
+[Epoch 2] Train loss: 0.82375 Val loss: 0.91173
+Time train: 2min 18.3sec
+Time val: 0min 30.06sec
+100%|██████████| 63/63 [02:10<00:00,  2.07s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.91s/it]
+[Epoch 3] Train loss: 0.80387 Val loss: 0.90163
+Time train: 2min 10.57sec
+Time val: 0min 30.51sec
+100%|██████████| 63/63 [02:11<00:00,  2.09s/it] 
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+[Epoch 4] Train loss: 0.75686 Val loss: 0.72265
+Time train: 2min 11.63sec
+Time val: 0min 31.15sec
+100%|██████████| 63/63 [02:14<00:00,  2.14s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.92s/it]
+[Epoch 5] Train loss: 0.74395 Val loss: 0.75960
+Time train: 2min 14.96sec
+Time val: 0min 30.72sec
+100%|██████████| 63/63 [02:23<00:00,  2.28s/it] 
+100%|██████████| 16/16 [00:31<00:00,  1.96s/it]
+[Epoch 6] Train loss: 0.79587 Val loss: 0.83268
+Time train: 2min 23.39sec
+Time val: 0min 31.41sec
+100%|██████████| 63/63 [02:11<00:00,  2.09s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+[Epoch 7] Train loss: 0.77117 Val loss: 0.76811
+Time train: 2min 11.41sec
+Time val: 0min 31.28sec
+100%|██████████| 63/63 [02:28<00:00,  2.36s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.91s/it]
+[Epoch 8] Train loss: 0.76464 Val loss: 0.71268
+Time train: 2min 28.98sec
+Time val: 0min 30.55sec
+100%|██████████| 63/63 [02:13<00:00,  2.12s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.90s/it]
+[Epoch 9] Train loss: 0.75056 Val loss: 0.81621
+Time train: 2min 13.79sec
+Time val: 0min 30.42sec
+100%|██████████| 63/63 [02:19<00:00,  2.22s/it] 
+100%|██████████| 16/16 [00:30<00:00,  1.94s/it]
+[Epoch 10] Train loss: 0.76771 Val loss: 0.83099
+Time train: 2min 19.88sec
+Time val: 0min 30.97sec
+100%|██████████| 63/63 [02:22<00:00,  2.27s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.93s/it]
+[Epoch 11] Train loss: 0.73558 Val loss: 0.73471
+Time train: 2min 22.91sec
+Time val: 0min 30.9sec
+100%|██████████| 63/63 [02:19<00:00,  2.21s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.91s/it]
+[Epoch 12] Train loss: 0.73337 Val loss: 0.73071
+Time train: 2min 19.45sec
+Time val: 0min 30.6sec
+100%|██████████| 63/63 [02:11<00:00,  2.09s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.94s/it]
+[Epoch 13] Train loss: 0.72916 Val loss: 0.74880
+Time train: 2min 11.43sec
+Time val: 0min 31.12sec
+100%|██████████| 63/63 [02:14<00:00,  2.13s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.94s/it]
+[Epoch 14] Train loss: 0.73961 Val loss: 0.75540
+Time train: 2min 14.27sec
+Time val: 0min 31.03sec
+100%|██████████| 63/63 [02:11<00:00,  2.09s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.94s/it]
+[Epoch 15] Train loss: 0.76297 Val loss: 0.73627
+Time train: 2min 11.39sec
+Time val: 0min 31.08sec
+100%|██████████| 63/63 [02:17<00:00,  2.18s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.93s/it]
+[Epoch 16] Train loss: 0.72611 Val loss: 0.74211
+Time train: 2min 17.09sec
+Time val: 0min 30.87sec
+100%|██████████| 63/63 [02:09<00:00,  2.05s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.91s/it]
+[Epoch 17] Train loss: 0.71954 Val loss: 0.73727
+Time train: 2min 9.04sec
+Time val: 0min 30.52sec
+100%|██████████| 63/63 [02:04<00:00,  1.98s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.92s/it]
+[Epoch 18] Train loss: 0.71326 Val loss: 0.77752
+Time train: 2min 4.5sec
+Time val: 0min 30.77sec
+100%|██████████| 63/63 [02:10<00:00,  2.07s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.93s/it]
+[Epoch 19] Train loss: 0.73454 Val loss: 0.78975
+Time train: 2min 10.39sec
+Time val: 0min 30.85sec
+100%|██████████| 63/63 [02:26<00:00,  2.32s/it] 
+100%|██████████| 16/16 [00:30<00:00,  1.88s/it]
+[Epoch 20] Train loss: 0.74392 Val loss: 0.78603
+Time train: 2min 26.19sec
+Time val: 0min 30.01sec
+100%|██████████| 63/63 [02:09<00:00,  2.06s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.93s/it]
+[Epoch 21] Train loss: 0.70408 Val loss: 0.73474
+Time train: 2min 9.98sec
+Time val: 0min 30.87sec
+100%|██████████| 63/63 [02:19<00:00,  2.22s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.89s/it]
+[Epoch 22] Train loss: 0.70228 Val loss: 0.69228
+Time train: 2min 19.57sec
+Time val: 0min 30.2sec
+100%|██████████| 63/63 [02:14<00:00,  2.13s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.94s/it]
+[Epoch 23] Train loss: 0.72540 Val loss: 0.77830
+Time train: 2min 14.14sec
+Time val: 0min 31.11sec
+100%|██████████| 63/63 [02:22<00:00,  2.26s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.90s/it]
+[Epoch 24] Train loss: 0.71771 Val loss: 0.72187
+Time train: 2min 22.6sec
+Time val: 0min 30.35sec
+100%|██████████| 63/63 [02:02<00:00,  1.95s/it]
+100%|██████████| 16/16 [00:32<00:00,  2.01s/it]
+100%|██████████| 678/678 [02:10<00:00,  5.18it/s]
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Ball Hockey_Ball Hockey Video 2024-02-24, 8 54 15 AM A_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Ice_Skating_Ice Skating Dec 2 2023 Camera 1 A_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Ice_Skating_Ice Skating Dec 2 2023 Camera 2 A_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Karate_Karate 1 Class PartA Camera1 2024-01-17 IMG_2373 A_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Karate_Karate 1 Class PartA Camera2 2024-01-17 IMG_4435 A_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Physical_Education_Physical_Education_Gr2_28_May_2024_Camera_2 A A_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Physical_Education_Physical_Education_Gr2_28_May_2024_Camera_1A A_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Physical_Education_Physical_Education_Gr2_28_May_2024_Camera_1B A_mean_depths.pt
+AP @ tol         10     15     30
+-------------  ----  -----  -----
+player-ground  1.73   2.49   4.73
+player-player  8.71  11.17  15.57
+mAP            5.22   6.83  10.15
+Avg mAP (across tolerances): 7.40
+[Epoch 25] Train loss: 0.74445 Val loss: 0.77733
+Val mAP: 0.07398
+New best mAP epoch!
+Time train: 2min 2.56sec
+Time val: 0min 32.1sec
+Time map: 2min 13.17sec
+New best epoch, saving model to checkpoint_best.pt
+100%|██████████| 63/63 [02:16<00:00,  2.17s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.94s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.48it/s]
+AP @ tol         10    15     30
+-------------  ----  ----  -----
+player-ground  1.69  2.75   6.35
+player-player  6.63  7.74  13.31
+mAP            4.16  5.25   9.83
+Avg mAP (across tolerances): 6.41
+[Epoch 26] Train loss: 0.73124 Val loss: 0.71578
+Val mAP: 0.06413
+Time train: 2min 16.54sec
+Time val: 0min 30.99sec
+Time map: 1min 47.09sec
+100%|██████████| 63/63 [02:13<00:00,  2.11s/it]
+100%|██████████| 16/16 [00:31<00:00,  2.00s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.47it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.56  2.01  3.58
+player-player  1.75  1.95  2.59
+mAP            1.66  1.98  3.09
+Avg mAP (across tolerances): 2.24
+[Epoch 27] Train loss: 0.71417 Val loss: 0.78274
+Val mAP: 0.02242
+Time train: 2min 13.0sec
+Time val: 0min 31.94sec
+Time map: 1min 48.22sec
+100%|██████████| 63/63 [02:20<00:00,  2.23s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.97s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.47it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.49  2.00  3.66
+player-player  3.02  3.40  4.87
+mAP            2.26  2.70  4.26
+Avg mAP (across tolerances): 3.07
+[Epoch 28] Train loss: 0.69817 Val loss: 0.73249
+Val mAP: 0.03072
+Time train: 2min 20.4sec
+Time val: 0min 31.55sec
+Time map: 1min 46.97sec
+100%|██████████| 63/63 [02:20<00:00,  2.23s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.99s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.47it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.30  1.61  2.87
+player-player  1.50  1.87  3.09
+mAP            1.40  1.74  2.98
+Avg mAP (across tolerances): 2.04
+[Epoch 29] Train loss: 0.71754 Val loss: 0.76243
+Val mAP: 0.02041
+Time train: 2min 20.43sec
+Time val: 0min 31.92sec
+Time map: 1min 47.25sec
+100%|██████████| 63/63 [02:16<00:00,  2.16s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.46it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.33  1.66  2.89
+player-player  2.16  4.98  7.96
+mAP            1.74  3.32  5.42
+Avg mAP (across tolerances): 3.50
+[Epoch 30] Train loss: 0.70149 Val loss: 0.75491
+Val mAP: 0.03495
+Time train: 2min 16.05sec
+Time val: 0min 31.25sec
+Time map: 1min 47.38sec
+100%|██████████| 63/63 [02:20<00:00,  2.23s/it]
+100%|██████████| 16/16 [00:32<00:00,  2.02s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.46it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.52  2.12  3.75
+player-player  2.72  3.80  6.07
+mAP            2.12  2.96  4.91
+Avg mAP (across tolerances): 3.33
+[Epoch 31] Train loss: 0.71347 Val loss: 0.76567
+Val mAP: 0.03330
+Time train: 2min 20.76sec
+Time val: 0min 32.3sec
+Time map: 1min 48.54sec
+100%|██████████| 63/63 [02:12<00:00,  2.11s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.46it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.60  2.26  4.60
+player-player  3.15  5.33  9.41
+mAP            2.38  3.79  7.01
+Avg mAP (across tolerances): 4.39
+[Epoch 32] Train loss: 0.70680 Val loss: 0.73721
+Val mAP: 0.04393
+Time train: 2min 12.91sec
+Time val: 0min 31.27sec
+Time map: 1min 47.3sec
+100%|██████████| 63/63 [02:16<00:00,  2.16s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.97s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.47it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.24  1.56  2.53
+player-player  2.77  4.77  9.77
+mAP            2.00  3.16  6.15
+Avg mAP (across tolerances): 3.77
+[Epoch 33] Train loss: 0.70167 Val loss: 0.78313
+Val mAP: 0.03772
+Time train: 2min 16.1sec
+Time val: 0min 31.58sec
+Time map: 1min 47.14sec
+100%|██████████| 63/63 [02:27<00:00,  2.35s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.96s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.47it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.41  1.88  3.42
+player-player  3.33  5.88  9.14
+mAP            2.37  3.88  6.28
+Avg mAP (across tolerances): 4.18
+[Epoch 34] Train loss: 0.70558 Val loss: 0.76826
+Val mAP: 0.04176
+Time train: 2min 27.77sec
+Time val: 0min 31.38sec
+Time map: 1min 47.02sec
+100%|██████████| 63/63 [02:22<00:00,  2.27s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.99s/it]
+100%|██████████| 678/678 [01:45<00:00,  6.44it/s]
+AP @ tol         10    15     30
+-------------  ----  ----  -----
+player-ground  1.70  2.60   5.15
+player-player  4.57  8.45  13.99
+mAP            3.14  5.52   9.57
+Avg mAP (across tolerances): 6.08
+[Epoch 35] Train loss: 0.70249 Val loss: 0.74074
+Val mAP: 0.06076
+Time train: 2min 22.99sec
+Time val: 0min 31.78sec
+Time map: 1min 48.78sec
+100%|██████████| 63/63 [02:12<00:00,  2.10s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.89s/it]
+100%|██████████| 678/678 [01:45<00:00,  6.45it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.72  2.48  4.75
+player-player  1.84  4.14  7.33
+mAP            1.78  3.31  6.04
+Avg mAP (across tolerances): 3.71
+[Epoch 36] Train loss: 0.68944 Val loss: 0.74525
+Val mAP: 0.03710
+Time train: 2min 12.6sec
+Time val: 0min 30.3sec
+Time map: 1min 47.51sec
+100%|██████████| 63/63 [02:17<00:00,  2.18s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+100%|██████████| 678/678 [01:45<00:00,  6.44it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.52  2.18  4.08
+player-player  1.92  5.83  8.75
+mAP            1.72  4.01  6.42
+Avg mAP (across tolerances): 4.05
+[Epoch 37] Train loss: 0.70561 Val loss: 0.76969
+Val mAP: 0.04048
+Time train: 2min 17.44sec
+Time val: 0min 31.19sec
+Time map: 1min 47.68sec
+100%|██████████| 63/63 [02:09<00:00,  2.06s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.48it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.52  2.19  3.92
+player-player  1.28  1.88  4.65
+mAP            1.40  2.03  4.29
+Avg mAP (across tolerances): 2.57
+[Epoch 38] Train loss: 0.70596 Val loss: 0.73232
+Val mAP: 0.02572
+Time train: 2min 9.82sec
+Time val: 0min 31.24sec
+Time map: 1min 47.13sec
+100%|██████████| 63/63 [02:13<00:00,  2.12s/it]
+100%|██████████| 16/16 [00:32<00:00,  2.04s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.46it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.45  1.93  3.39
+player-player  2.29  4.12  6.87
+mAP            1.87  3.03  5.13
+Avg mAP (across tolerances): 3.34
+[Epoch 39] Train loss: 0.68866 Val loss: 0.75501
+Val mAP: 0.03341
+Time train: 2min 13.71sec
+Time val: 0min 32.59sec
+Time map: 1min 48.33sec
+100%|██████████| 63/63 [02:36<00:00,  2.48s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.91s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.46it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.46  1.89  3.39
+player-player  2.06  3.68  5.73
+mAP            1.76  2.78  4.56
+Avg mAP (across tolerances): 3.03
+[Epoch 40] Train loss: 0.70735 Val loss: 0.71581
+Val mAP: 0.03035
+Time train: 2min 36.47sec
+Time val: 0min 30.54sec
+Time map: 1min 47.4sec
+100%|██████████| 63/63 [02:14<00:00,  2.14s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.92s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.47it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.35  1.66  2.74
+player-player  1.70  3.18  4.56
+mAP            1.52  2.42  3.65
+Avg mAP (across tolerances): 2.53
+[Epoch 41] Train loss: 0.68321 Val loss: 0.75341
+Val mAP: 0.02532
+Time train: 2min 14.95sec
+Time val: 0min 30.75sec
+Time map: 1min 47.1sec
+100%|██████████| 63/63 [02:25<00:00,  2.31s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.99s/it]
+100%|██████████| 678/678 [01:45<00:00,  6.45it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.51  2.07  3.79
+player-player  1.39  2.89  4.63
+mAP            1.45  2.48  4.21
+Avg mAP (across tolerances): 2.71
+[Epoch 42] Train loss: 0.70515 Val loss: 0.72902
+Val mAP: 0.02714
+Time train: 2min 25.67sec
+Time val: 0min 31.81sec
+Time map: 1min 47.53sec
+100%|██████████| 63/63 [02:22<00:00,  2.25s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.99s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.47it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.51  2.24  3.99
+player-player  1.48  3.06  5.08
+mAP            1.49  2.65  4.53
+Avg mAP (across tolerances): 2.89
+[Epoch 43] Train loss: 0.69507 Val loss: 0.74084
+Val mAP: 0.02891
+Time train: 2min 22.06sec
+Time val: 0min 31.86sec
+Time map: 1min 48.15sec
+100%|██████████| 63/63 [02:11<00:00,  2.10s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.90s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.46it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.49  2.19  3.99
+player-player  1.32  2.74  4.46
+mAP            1.41  2.46  4.23
+Avg mAP (across tolerances): 2.70
+[Epoch 44] Train loss: 0.69611 Val loss: 0.71902
+Val mAP: 0.02698
+Time train: 2min 12.0sec
+Time val: 0min 30.45sec
+Time map: 1min 47.37sec
+100%|██████████| 63/63 [02:16<00:00,  2.16s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.92s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.47it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.50  2.05  3.86
+player-player  1.40  2.83  4.45
+mAP            1.45  2.44  4.16
+Avg mAP (across tolerances): 2.68
+[Epoch 45] Train loss: 0.71913 Val loss: 0.77759
+Val mAP: 0.02681
+Time train: 2min 16.23sec
+Time val: 0min 30.77sec
+Time map: 1min 47.2sec
+100%|██████████| 63/63 [02:22<00:00,  2.26s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.92s/it]
+100%|██████████| 678/678 [01:45<00:00,  6.45it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.54  2.11  4.04
+player-player  1.54  3.18  4.82
+mAP            1.54  2.64  4.43
+Avg mAP (across tolerances): 2.87
+[Epoch 46] Train loss: 0.69276 Val loss: 0.78742
+Val mAP: 0.02870
+Time train: 2min 22.08sec
+Time val: 0min 30.73sec
+Time map: 1min 47.54sec
+100%|██████████| 63/63 [02:14<00:00,  2.14s/it]
+100%|██████████| 16/16 [00:32<00:00,  2.06s/it]
+100%|██████████| 678/678 [01:45<00:00,  6.45it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.50  2.06  3.86
+player-player  1.45  2.90  4.55
+mAP            1.48  2.48  4.20
+Avg mAP (across tolerances): 2.72
+[Epoch 47] Train loss: 0.70928 Val loss: 0.76632
+Val mAP: 0.02720
+Time train: 2min 14.58sec
+Time val: 0min 32.97sec
+Time map: 1min 48.71sec
+100%|██████████| 63/63 [02:37<00:00,  2.50s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.92s/it]
+100%|██████████| 678/678 [01:45<00:00,  6.45it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.53  2.12  3.98
+player-player  1.47  3.06  4.74
+mAP            1.50  2.59  4.36
+Avg mAP (across tolerances): 2.82
+[Epoch 48] Train loss: 0.69707 Val loss: 0.77078
+Val mAP: 0.02818
+Time train: 2min 37.38sec
+Time val: 0min 30.76sec
+Time map: 1min 47.57sec
+100%|██████████| 63/63 [02:16<00:00,  2.17s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+100%|██████████| 678/678 [01:44<00:00,  6.47it/s]
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.48  2.05  3.83
+player-player  1.40  2.90  4.71
+mAP            1.44  2.47  4.27
+Avg mAP (across tolerances): 2.73
+[Epoch 49] Train loss: 0.70539 Val loss: 0.77287
+Val mAP: 0.02727
+Time train: 2min 16.85sec
+Time val: 0min 31.16sec
+Time map: 1min 47.39sec
+START INFERENCE
+Loaded best checkpoint from /home/ulg/INTELSIG/cvermey/T-DEED-Hybride/checkpoints/Ontario/Ontario_pose/checkpoint_best.pt
+100%|██████████| 10806/10806 [13:40<00:00, 13.16it/s] 
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Ball Hockey_Ball Hockey Video 2024-03-02, 10 13 42 AM D_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Ball Hockey_Ball Hockey Video 2024-03-02, 10 14 36 AM D_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Ice_Skating_Ice Skating Jan 13 2024 Camera 2 C_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Ice_Skating_Ice Skating Jan 13 2024 Camera 1 C_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Karate_Karate 5 Camera2 Video 2024-02-08, 19 05 35 F_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Karate_Karate 5 Camera1 Video 2024-02-08, 7 06 02 PM F_mean_depths.pt
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Physical_Education_Physical_Education_Gr5_30_May_2024_Camera_2A_converted E_mean_depths.pt
+=== Results on TEST (w/o NMS) ===
+Error (frame-level): 0.11
+
+Exact frame      F1    TP    FP    FN
+-------------  ----  ----  ----  ----
+any            0.00     0     5   290
+player-ground  0.00     0     0   176
+player-player  0.00     0     5   114
+
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  0.82  0.99  1.28
+player-player  0.33  0.38  0.44
+mAP            0.58  0.68  0.86
+Avg mAP (across tolerances): 0.71
+=== Results on TEST (w/ NMS1) ===
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  1.43  1.72  2.24
+player-player  0.68  0.77  0.91
+mAP            1.06  1.24  1.57
+Avg mAP (across tolerances): 1.29
+=== Results on TEST (w/ SNMS1) ===
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  0.82  0.99  1.28
+player-player  0.33  0.38  0.44
+mAP            0.58  0.68  0.86
+Avg mAP (across tolerances): 0.71
+=== Results on TEST (w/ SNMS5) ===
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  2.31  2.80  3.62
+player-player  1.52  1.72  2.07
+mAP            1.91  2.26  2.84
+Avg mAP (across tolerances): 2.34
+=== Results on TEST (w/ SNMS10) ===
+AP @ tol         10    15    30
+-------------  ----  ----  ----
+player-ground  3.04  3.70  4.76
+player-player  2.52  2.96  3.56
+mAP            2.78  3.33  4.16
+Avg mAP (across tolerances): 3.42
+Storing predictions with SNMS10
+=== TIMING SUMMARY ===
+Total training time: 3h 5min 26.03sec
+Inference time (test): 146min 43.02sec
+======================
+CORRECTLY FINISHED TRAINING AND INFERENCE

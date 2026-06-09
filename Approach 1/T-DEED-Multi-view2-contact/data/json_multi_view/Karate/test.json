@@ -1,0 +1,243 @@
+[
+    {
+        "video": "Karate/Karate 2 Camera1 2024-01-18 IMG_2413 C",
+        "num_frames": 45177,
+        "fps": 29.98387214527016,
+        "events": [
+            {
+                "label": "contact",
+                "frame": 151
+            },
+            {
+                "label": "contact",
+                "frame": 227
+            },
+            {
+                "label": "contact",
+                "frame": 227
+            },
+            {
+                "label": "contact",
+                "frame": 376
+            },
+            {
+                "label": "contact",
+                "frame": 460
+            },
+            {
+                "label": "contact",
+                "frame": 680
+            },
+            {
+                "label": "contact",
+                "frame": 798
+            },
+            {
+                "label": "contact",
+                "frame": 887
+            },
+            {
+                "label": "contact",
+                "frame": 1157
+            },
+            {
+                "label": "contact",
+                "frame": 1203
+            },
+            {
+                "label": "contact",
+                "frame": 1256
+            },
+            {
+                "label": "contact",
+                "frame": 1321
+            },
+            {
+                "label": "contact",
+                "frame": 1384
+            },
+            {
+                "label": "contact",
+                "frame": 1531
+            },
+            {
+                "label": "contact",
+                "frame": 1593
+            },
+            {
+                "label": "contact",
+                "frame": 1666
+            },
+            {
+                "label": "contact",
+                "frame": 1742
+            },
+            {
+                "label": "contact",
+                "frame": 1813
+            },
+            {
+                "label": "contact",
+                "frame": 2754
+            },
+            {
+                "label": "contact",
+                "frame": 2920
+            },
+            {
+                "label": "contact",
+                "frame": 2999
+            },
+            {
+                "label": "contact",
+                "frame": 3128
+            },
+            {
+                "label": "contact",
+                "frame": 3213
+            },
+            {
+                "label": "contact",
+                "frame": 3390
+            },
+            {
+                "label": "contact",
+                "frame": 3457
+            },
+            {
+                "label": "contact",
+                "frame": 3532
+            },
+            {
+                "label": "contact",
+                "frame": 3604
+            },
+            {
+                "label": "contact",
+                "frame": 3666
+            },
+            {
+                "label": "contact",
+                "frame": 3951
+            },
+            {
+                "label": "contact",
+                "frame": 4020
+            },
+            {
+                "label": "contact",
+                "frame": 4098
+            },
+            {
+                "label": "contact",
+                "frame": 4188
+            },
+            {
+                "label": "contact",
+                "frame": 4263
+            },
+            {
+                "label": "contact",
+                "frame": 4704
+            },
+            {
+                "label": "contact",
+                "frame": 4789
+            },
+            {
+                "label": "contact",
+                "frame": 4861
+            },
+            {
+                "label": "contact",
+                "frame": 4939
+            },
+            {
+                "label": "contact",
+                "frame": 10153
+            },
+            {
+                "label": "contact",
+                "frame": 10794
+            },
+            {
+                "label": "contact",
+                "frame": 11203
+            },
+            {
+                "label": "contact",
+                "frame": 11905
+            },
+            {
+                "label": "contact",
+                "frame": 11999
+            },
+            {
+                "label": "contact",
+                "frame": 12091
+            },
+            {
+                "label": "contact",
+                "frame": 12173
+            },
+            {
+                "label": "contact",
+                "frame": 40055
+            },
+            {
+                "label": "contact",
+                "frame": 40122
+            },
+            {
+                "label": "contact",
+                "frame": 40296
+            },
+            {
+                "label": "contact",
+                "frame": 40389
+            },
+            {
+                "label": "contact",
+                "frame": 41244
+            },
+            {
+                "label": "contact",
+                "frame": 41386
+            },
+            {
+                "label": "contact",
+                "frame": 43452
+            },
+            {
+                "label": "contact",
+                "frame": 43487
+            },
+            {
+                "label": "contact",
+                "frame": 43528
+            },
+            {
+                "label": "contact",
+                "frame": 43548
+            },
+            {
+                "label": "contact",
+                "frame": 43668
+            }
+        ],
+        "views": [
+            {
+                "video": "Karate/Karate 2 Camera1 2024-01-18 IMG_2413 C",
+                "is_ref": true,
+                "_fps": 29.98387214527016,
+                "offset": 0.0
+            },
+            {
+                "video": "Karate/Karate 2 Camera2 2024-01-18 IMG_4460 C",
+                "is_ref": false,
+                "_fps": 29.983899613258753,
+                "offset": 0.54
+            }
+        ]
+    }
+]

@@ -1,0 +1,22 @@
+{"time":"2026-05-20T09:36:08.40439183+02:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-05-20T09:36:08.406265066+02:00","level":"INFO","msg":"stream: starting","core version":"0.26.1"}
+{"time":"2026-05-20T09:36:16.67407339+02:00","level":"INFO","msg":"stream: created new stream","id":"69yg5en0"}
+{"time":"2026-05-20T09:36:16.674139461+02:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-05-20T09:36:16.674700947+02:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-05-20T09:36:16.674714436+02:00","level":"INFO","msg":"writer: started","stream_id":"69yg5en0"}
+{"time":"2026-05-20T09:36:16.674729631+02:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-05-20T09:36:46.704590962+02:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2026-05-20T09:36:51.883635243+02:00","level":"INFO","msg":"filestream: sending request","total_files":1,"console_offset":0,"console_lines":3}
+{"time":"2026-05-20T09:37:53.684574455+02:00","level":"INFO","msg":"api: retrying HTTP error","status":500,"url":"https://api.wandb.ai/files/clementvermeylen-universit-de-li-ge/BottomTDEED-alan/69yg5en0/file_stream","body":"{\"error\":\"context deadline exceeded\"}"}
+{"time":"2026-05-20T09:38:10.147266228+02:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-05-20T09:38:10.147930571+02:00","level":"INFO","msg":"filestream: sending request","total_files":0}
+{"time":"2026-05-20T09:38:13.51705624+02:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-20T09:38:25.148824103+02:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-05-20T09:38:25.148966241+02:00","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":0,"events_lines":10,"console_offset":3,"console_lines":13,"uploaded_len":2}
+{"time":"2026-05-20T09:38:34.440729685+02:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-05-20T09:38:34.440856799+02:00","level":"INFO","msg":"filestream: sending request","total_files":2,"console_offset":15,"console_lines":23,"uploaded_len":3,"complete":true,"exit_code":1}
+{"time":"2026-05-20T09:38:53.32578758+02:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-05-20T09:38:53.325891148+02:00","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-05-20T09:38:53.325911409+02:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-05-20T09:38:53.327923507+02:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-05-20T09:38:53.327931248+02:00","level":"INFO","msg":"stream: all finished"}

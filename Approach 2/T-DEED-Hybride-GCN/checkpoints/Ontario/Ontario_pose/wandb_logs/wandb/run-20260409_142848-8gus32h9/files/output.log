@@ -1,0 +1,33 @@
+[34m[1mwandb[0m: Detected [huggingface_hub.inference] in use.
+[34m[1mwandb[0m: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+[34m[1mwandb[0m: For more information, check out the docs at: https://weave-docs.wandb.ai/
+Dataset size: 500
+Loaded pose clips from store/Ontario\POSE_LEN50DIS0SPLITdata\ontario\train
+data\ontario\train.json : 1 videos, 43281 frames
+Loaded pose clips from store/Ontario\POSE_LEN50DIS0SPLITdata\ontario\val
+data\ontario\val.json : 1 videos, 43281 frames
+Datasets have been loaded from previous versions correctly!
+Traceback (most recent call last):
+  File "C:\Users\clement\Desktop\T-DEED\T-DEED\train_tdeed.py", line 389, in <module>
+    main(get_args())
+  File "C:\Users\clement\Desktop\T-DEED\T-DEED\train_tdeed.py", line 189, in main
+    model = TDEEDModel(args=args)
+  File "C:\Users\clement\Desktop\T-DEED\T-DEED\model\model.py", line 334, in __init__
+    self._model = TDEEDModel.Impl(args=args)
+  File "C:\Users\clement\Desktop\T-DEED\T-DEED\model\model.py", line 98, in __init__
+    self._temp_fine = EDSGPMIXERLayers(feat_dim, args.clip_len, num_layers=args.n_layers, ks=args.sgp_ks, k=args.sgp_r, concat=True)
+  File "C:\Users\clement\Desktop\T-DEED\T-DEED\model\modules.py", line 63, in __init__
+    self._sgp = nn.ModuleList(SGPBlock(feat_dim, kernel_size=ks, k=k, init_conv_vars=0.1) for _ in range(self.tot_layers))
+  File "C:\Users\clement\miniconda3\envs\tdeed\lib\site-packages\torch\nn\modules\container.py", line 279, in __init__
+    self += modules
+  File "C:\Users\clement\miniconda3\envs\tdeed\lib\site-packages\torch\nn\modules\container.py", line 320, in __iadd__
+    return self.extend(modules)
+  File "C:\Users\clement\miniconda3\envs\tdeed\lib\site-packages\torch\nn\modules\container.py", line 401, in extend
+    for i, module in enumerate(modules):
+  File "C:\Users\clement\Desktop\T-DEED\T-DEED\model\modules.py", line 63, in <genexpr>
+    self._sgp = nn.ModuleList(SGPBlock(feat_dim, kernel_size=ks, k=k, init_conv_vars=0.1) for _ in range(self.tot_layers))
+  File "C:\Users\clement\Desktop\T-DEED\T-DEED\model\modules.py", line 115, in __init__
+    self.gn = nn.GroupNorm(16, n_embd)
+  File "C:\Users\clement\miniconda3\envs\tdeed\lib\site-packages\torch\nn\modules\normalization.py", line 266, in __init__
+    raise ValueError('num_channels must be divisible by num_groups')
+ValueError: num_channels must be divisible by num_groups

@@ -1,0 +1,14 @@
+{"time":"2026-05-19T23:40:31.943017762+02:00","level":"INFO","msg":"main: starting server","port-filename":"/localsc/cvermey/1101810/tmpsp5vcdu_/port-2417508.txt","pid":2417508,"detached":false,"idle-timeout":600000000000,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-05-19T23:40:31.945758073+02:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":2417508}
+{"time":"2026-05-19T23:40:31.945745935+02:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/localsc/cvermey/1101810/wandb-2417508-2417522-3042386360/socket","Net":"unix"}}
+{"time":"2026-05-19T23:40:32.118196297+02:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-05-19T23:40:32.134536811+02:00","level":"INFO","msg":"handleInformInit: received","streamId":"9qo7524v","id":"1(@)"}
+{"time":"2026-05-19T23:40:32.483931265+02:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"9qo7524v","id":"1(@)"}
+{"time":"2026-05-19T23:40:34.647290901+02:00","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(@)"}
+{"time":"2026-05-19T23:40:34.647345885+02:00","level":"INFO","msg":"server is shutting down"}
+{"time":"2026-05-19T23:40:34.647344202+02:00","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2026-05-19T23:40:34.647453639+02:00","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2026-05-19T23:40:34.647509204+02:00","level":"INFO","msg":"server: listener closed","addr":{"Name":"/localsc/cvermey/1101810/wandb-2417508-2417522-3042386360/socket","Net":"unix"}}
+{"time":"2026-05-19T23:40:36.213975313+02:00","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(@)"}
+{"time":"2026-05-19T23:40:36.213994403+02:00","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2026-05-19T23:40:36.214015585+02:00","level":"INFO","msg":"server is closed"}

@@ -1,0 +1,7 @@
+{"time":"2026-05-22T02:35:19.402506641+02:00","level":"INFO","msg":"main: starting server","port-filename":"/localsc/cvermey/1108870/tmpshhl9gjl/port-2758461.txt","pid":2758461,"detached":false,"idle-timeout":600000000000,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-05-22T02:35:19.408845071+02:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":2758461}
+{"time":"2026-05-22T02:35:19.40883178+02:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/localsc/cvermey/1108870/wandb-2758461-2758475-3791255705/socket","Net":"unix"}}
+{"time":"2026-05-22T02:35:19.578907848+02:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-05-22T02:35:19.596795599+02:00","level":"INFO","msg":"handleInformInit: received","streamId":"m20idmof","id":"1(@)"}
+{"time":"2026-05-22T02:35:19.976532079+02:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"m20idmof","id":"1(@)"}
+{"time":"2026-05-22T02:35:25.504863188+02:00","level":"INFO","msg":"connection: cancelling request","id":"1(@)","requestId":"a24fq9gd6otc"}

@@ -1,0 +1,2601 @@
+[
+    {
+        "video": "Ice_Skating/Ice Skating Dec 3 2023 Camera 2 B",
+        "num_frames": 76210,
+        "fps": 29.973491492893046,
+        "events": [
+            {
+                "label": "player-ground",
+                "frame": 2588
+            },
+            {
+                "label": "player-ground",
+                "frame": 4755
+            },
+            {
+                "label": "player-ground",
+                "frame": 4871
+            },
+            {
+                "label": "player-ground",
+                "frame": 4914
+            },
+            {
+                "label": "player-ground",
+                "frame": 5838
+            },
+            {
+                "label": "player-ground",
+                "frame": 6003
+            },
+            {
+                "label": "player-ground",
+                "frame": 7032
+            },
+            {
+                "label": "player-ground",
+                "frame": 7868
+            },
+            {
+                "label": "player-ground",
+                "frame": 8608
+            },
+            {
+                "label": "player-ground",
+                "frame": 9177
+            },
+            {
+                "label": "player-ground",
+                "frame": 9885
+            },
+            {
+                "label": "player-ground",
+                "frame": 10456
+            },
+            {
+                "label": "player-ground",
+                "frame": 11058
+            },
+            {
+                "label": "player-ground",
+                "frame": 11060
+            },
+            {
+                "label": "player-ground",
+                "frame": 11300
+            },
+            {
+                "label": "player-ground",
+                "frame": 12242
+            },
+            {
+                "label": "player-ground",
+                "frame": 13539
+            },
+            {
+                "label": "player-ground",
+                "frame": 13710
+            },
+            {
+                "label": "player-ground",
+                "frame": 15036
+            },
+            {
+                "label": "player-ground",
+                "frame": 15335
+            },
+            {
+                "label": "player-ground",
+                "frame": 15382
+            },
+            {
+                "label": "player-ground",
+                "frame": 17421
+            },
+            {
+                "label": "player-ground",
+                "frame": 17628
+            },
+            {
+                "label": "player-ground",
+                "frame": 19166
+            },
+            {
+                "label": "player-ground",
+                "frame": 19420
+            },
+            {
+                "label": "player-ground",
+                "frame": 19443
+            },
+            {
+                "label": "player-ground",
+                "frame": 19512
+            },
+            {
+                "label": "player-ground",
+                "frame": 20537
+            },
+            {
+                "label": "player-ground",
+                "frame": 20732
+            },
+            {
+                "label": "player-ground",
+                "frame": 21289
+            },
+            {
+                "label": "player-ground",
+                "frame": 21311
+            },
+            {
+                "label": "player-ground",
+                "frame": 23018
+            },
+            {
+                "label": "player-ground",
+                "frame": 24339
+            },
+            {
+                "label": "player-ground",
+                "frame": 24675
+            },
+            {
+                "label": "player-ground",
+                "frame": 25302
+            },
+            {
+                "label": "player-ground",
+                "frame": 25437
+            },
+            {
+                "label": "player-player",
+                "frame": 25699
+            },
+            {
+                "label": "player-ground",
+                "frame": 26133
+            },
+            {
+                "label": "player-ground",
+                "frame": 26465
+            },
+            {
+                "label": "player-ground",
+                "frame": 27183
+            },
+            {
+                "label": "player-ground",
+                "frame": 27573
+            },
+            {
+                "label": "player-player",
+                "frame": 27701
+            },
+            {
+                "label": "player-ground",
+                "frame": 27739
+            },
+            {
+                "label": "player-ground",
+                "frame": 28355
+            },
+            {
+                "label": "player-ground",
+                "frame": 29007
+            },
+            {
+                "label": "player-ground",
+                "frame": 29668
+            },
+            {
+                "label": "player-ground",
+                "frame": 29679
+            },
+            {
+                "label": "player-ground",
+                "frame": 29790
+            },
+            {
+                "label": "player-ground",
+                "frame": 31075
+            },
+            {
+                "label": "player-ground",
+                "frame": 32044
+            },
+            {
+                "label": "player-ground",
+                "frame": 32453
+            },
+            {
+                "label": "player-ground",
+                "frame": 33177
+            },
+            {
+                "label": "player-ground",
+                "frame": 33599
+            },
+            {
+                "label": "player-ground",
+                "frame": 33830
+            },
+            {
+                "label": "player-ground",
+                "frame": 34096
+            },
+            {
+                "label": "player-ground",
+                "frame": 34255
+            },
+            {
+                "label": "player-ground",
+                "frame": 34294
+            },
+            {
+                "label": "player-ground",
+                "frame": 34397
+            },
+            {
+                "label": "player-ground",
+                "frame": 34957
+            },
+            {
+                "label": "player-ground",
+                "frame": 35006
+            },
+            {
+                "label": "player-ground",
+                "frame": 35158
+            },
+            {
+                "label": "player-ground",
+                "frame": 35339
+            },
+            {
+                "label": "player-ground",
+                "frame": 35800
+            },
+            {
+                "label": "player-ground",
+                "frame": 36250
+            },
+            {
+                "label": "player-ground",
+                "frame": 36324
+            },
+            {
+                "label": "player-ground",
+                "frame": 36507
+            },
+            {
+                "label": "player-ground",
+                "frame": 37085
+            },
+            {
+                "label": "player-ground",
+                "frame": 37250
+            },
+            {
+                "label": "player-ground",
+                "frame": 37553
+            },
+            {
+                "label": "player-ground",
+                "frame": 37619
+            },
+            {
+                "label": "player-ground",
+                "frame": 37913
+            },
+            {
+                "label": "player-ground",
+                "frame": 38169
+            },
+            {
+                "label": "player-ground",
+                "frame": 38348
+            },
+            {
+                "label": "player-ground",
+                "frame": 38448
+            },
+            {
+                "label": "player-ground",
+                "frame": 38606
+            },
+            {
+                "label": "player-ground",
+                "frame": 39350
+            },
+            {
+                "label": "player-ground",
+                "frame": 39368
+            },
+            {
+                "label": "player-ground",
+                "frame": 39457
+            },
+            {
+                "label": "player-ground",
+                "frame": 39838
+            },
+            {
+                "label": "player-ground",
+                "frame": 40013
+            },
+            {
+                "label": "player-ground",
+                "frame": 40832
+            },
+            {
+                "label": "player-ground",
+                "frame": 40854
+            },
+            {
+                "label": "player-ground",
+                "frame": 41354
+            },
+            {
+                "label": "player-ground",
+                "frame": 41712
+            },
+            {
+                "label": "player-ground",
+                "frame": 42145
+            },
+            {
+                "label": "player-ground",
+                "frame": 42636
+            },
+            {
+                "label": "player-ground",
+                "frame": 42701
+            },
+            {
+                "label": "player-ground",
+                "frame": 42792
+            },
+            {
+                "label": "player-ground",
+                "frame": 43276
+            },
+            {
+                "label": "player-ground",
+                "frame": 43458
+            },
+            {
+                "label": "player-ground",
+                "frame": 43646
+            },
+            {
+                "label": "player-ground",
+                "frame": 43976
+            },
+            {
+                "label": "player-ground",
+                "frame": 44590
+            },
+            {
+                "label": "player-ground",
+                "frame": 45004
+            },
+            {
+                "label": "player-ground",
+                "frame": 45021
+            },
+            {
+                "label": "player-ground",
+                "frame": 45857
+            },
+            {
+                "label": "player-ground",
+                "frame": 45896
+            },
+            {
+                "label": "player-ground",
+                "frame": 46637
+            },
+            {
+                "label": "player-ground",
+                "frame": 47624
+            },
+            {
+                "label": "player-ground",
+                "frame": 47637
+            },
+            {
+                "label": "player-ground",
+                "frame": 47962
+            },
+            {
+                "label": "player-ground",
+                "frame": 48310
+            },
+            {
+                "label": "player-ground",
+                "frame": 48386
+            },
+            {
+                "label": "player-ground",
+                "frame": 49139
+            },
+            {
+                "label": "player-ground",
+                "frame": 49252
+            },
+            {
+                "label": "player-ground",
+                "frame": 49542
+            },
+            {
+                "label": "player-ground",
+                "frame": 49982
+            },
+            {
+                "label": "player-ground",
+                "frame": 50017
+            },
+            {
+                "label": "player-ground",
+                "frame": 50804
+            },
+            {
+                "label": "player-ground",
+                "frame": 50835
+            },
+            {
+                "label": "player-ground",
+                "frame": 50911
+            },
+            {
+                "label": "player-ground",
+                "frame": 51493
+            },
+            {
+                "label": "player-ground",
+                "frame": 51951
+            },
+            {
+                "label": "player-ground",
+                "frame": 53120
+            },
+            {
+                "label": "player-ground",
+                "frame": 53302
+            },
+            {
+                "label": "player-ground",
+                "frame": 54376
+            },
+            {
+                "label": "player-ground",
+                "frame": 54930
+            },
+            {
+                "label": "player-ground",
+                "frame": 55040
+            },
+            {
+                "label": "player-ground",
+                "frame": 55359
+            },
+            {
+                "label": "player-ground",
+                "frame": 55710
+            },
+            {
+                "label": "player-player",
+                "frame": 56197
+            },
+            {
+                "label": "player-ground",
+                "frame": 56240
+            },
+            {
+                "label": "player-ground",
+                "frame": 56298
+            },
+            {
+                "label": "player-ground",
+                "frame": 56517
+            },
+            {
+                "label": "player-ground",
+                "frame": 58106
+            },
+            {
+                "label": "player-ground",
+                "frame": 58464
+            },
+            {
+                "label": "player-ground",
+                "frame": 58968
+            },
+            {
+                "label": "player-ground",
+                "frame": 59010
+            },
+            {
+                "label": "player-ground",
+                "frame": 59781
+            },
+            {
+                "label": "player-ground",
+                "frame": 59950
+            },
+            {
+                "label": "player-ground",
+                "frame": 60302
+            },
+            {
+                "label": "player-ground",
+                "frame": 60762
+            },
+            {
+                "label": "player-ground",
+                "frame": 61414
+            },
+            {
+                "label": "player-ground",
+                "frame": 61890
+            },
+            {
+                "label": "player-ground",
+                "frame": 62587
+            },
+            {
+                "label": "player-ground",
+                "frame": 63100
+            },
+            {
+                "label": "player-ground",
+                "frame": 63857
+            },
+            {
+                "label": "player-ground",
+                "frame": 64077
+            },
+            {
+                "label": "player-ground",
+                "frame": 64321
+            },
+            {
+                "label": "player-ground",
+                "frame": 65223
+            },
+            {
+                "label": "player-player",
+                "frame": 65618
+            },
+            {
+                "label": "player-ground",
+                "frame": 65629
+            },
+            {
+                "label": "player-ground",
+                "frame": 66499
+            },
+            {
+                "label": "player-ground",
+                "frame": 66648
+            },
+            {
+                "label": "player-ground",
+                "frame": 67803
+            },
+            {
+                "label": "player-ground",
+                "frame": 68053
+            },
+            {
+                "label": "player-ground",
+                "frame": 68077
+            },
+            {
+                "label": "player-ground",
+                "frame": 68361
+            },
+            {
+                "label": "player-ground",
+                "frame": 69076
+            },
+            {
+                "label": "player-ground",
+                "frame": 69221
+            },
+            {
+                "label": "player-ground",
+                "frame": 69941
+            },
+            {
+                "label": "player-ground",
+                "frame": 70347
+            },
+            {
+                "label": "player-player",
+                "frame": 70393
+            },
+            {
+                "label": "player-ground",
+                "frame": 70803
+            },
+            {
+                "label": "player-ground",
+                "frame": 71439
+            },
+            {
+                "label": "player-ground",
+                "frame": 71596
+            },
+            {
+                "label": "player-ground",
+                "frame": 72100
+            },
+            {
+                "label": "player-ground",
+                "frame": 73835
+            },
+            {
+                "label": "player-ground",
+                "frame": 74549
+            },
+            {
+                "label": "player-ground",
+                "frame": 75029
+            },
+            {
+                "label": "player-ground",
+                "frame": 75453
+            },
+            {
+                "label": "player-ground",
+                "frame": 76112
+            }
+        ],
+        "views": [
+            {
+                "video": "Ice_Skating/Ice Skating Dec 3 2023 Camera 2 B",
+                "is_ref": true,
+                "_fps": 29.973491492893046,
+                "offset": 0.0
+            },
+            {
+                "video": "Ice_Skating/Ice Skating Dec 3 2023 Camera 1 B",
+                "is_ref": false,
+                "_fps": 29.942164807239084,
+                "offset": 264.18
+            }
+        ]
+    },
+    {
+        "video": "Ice_Skating/Ice Skating Jan 14 2024 Camera 2 D",
+        "num_frames": 68451,
+        "fps": 29.999539823862104,
+        "events": [
+            {
+                "label": "player-ground",
+                "frame": 403
+            },
+            {
+                "label": "player-ground",
+                "frame": 494
+            },
+            {
+                "label": "player-ground",
+                "frame": 576
+            },
+            {
+                "label": "player-ground",
+                "frame": 793
+            },
+            {
+                "label": "player-ground",
+                "frame": 811
+            },
+            {
+                "label": "player-ground",
+                "frame": 992
+            },
+            {
+                "label": "player-ground",
+                "frame": 1407
+            },
+            {
+                "label": "player-ground",
+                "frame": 2172
+            },
+            {
+                "label": "player-ground",
+                "frame": 2455
+            },
+            {
+                "label": "player-ground",
+                "frame": 3126
+            },
+            {
+                "label": "player-ground",
+                "frame": 3471
+            },
+            {
+                "label": "player-ground",
+                "frame": 3514
+            },
+            {
+                "label": "player-ground",
+                "frame": 3665
+            },
+            {
+                "label": "player-ground",
+                "frame": 3786
+            },
+            {
+                "label": "player-ground",
+                "frame": 3872
+            },
+            {
+                "label": "player-ground",
+                "frame": 4309
+            },
+            {
+                "label": "player-ground",
+                "frame": 4546
+            },
+            {
+                "label": "player-ground",
+                "frame": 4645
+            },
+            {
+                "label": "player-ground",
+                "frame": 5052
+            },
+            {
+                "label": "player-ground",
+                "frame": 5124
+            },
+            {
+                "label": "player-ground",
+                "frame": 5946
+            },
+            {
+                "label": "player-ground",
+                "frame": 6471
+            },
+            {
+                "label": "player-ground",
+                "frame": 6596
+            },
+            {
+                "label": "player-ground",
+                "frame": 6760
+            },
+            {
+                "label": "player-player",
+                "frame": 6843
+            },
+            {
+                "label": "player-ground",
+                "frame": 6924
+            },
+            {
+                "label": "player-ground",
+                "frame": 7081
+            },
+            {
+                "label": "player-ground",
+                "frame": 7090
+            },
+            {
+                "label": "player-ground",
+                "frame": 7182
+            },
+            {
+                "label": "player-ground",
+                "frame": 7194
+            },
+            {
+                "label": "player-ground",
+                "frame": 7706
+            },
+            {
+                "label": "player-ground",
+                "frame": 7755
+            },
+            {
+                "label": "player-ground",
+                "frame": 8004
+            },
+            {
+                "label": "player-ground",
+                "frame": 8116
+            },
+            {
+                "label": "player-ground",
+                "frame": 8135
+            },
+            {
+                "label": "player-ground",
+                "frame": 8277
+            },
+            {
+                "label": "player-ground",
+                "frame": 8464
+            },
+            {
+                "label": "player-ground",
+                "frame": 8747
+            },
+            {
+                "label": "player-ground",
+                "frame": 8912
+            },
+            {
+                "label": "player-ground",
+                "frame": 9071
+            },
+            {
+                "label": "player-ground",
+                "frame": 9160
+            },
+            {
+                "label": "player-ground",
+                "frame": 9201
+            },
+            {
+                "label": "player-ground",
+                "frame": 9525
+            },
+            {
+                "label": "player-ground",
+                "frame": 9562
+            },
+            {
+                "label": "player-ground",
+                "frame": 9596
+            },
+            {
+                "label": "player-ground",
+                "frame": 10025
+            },
+            {
+                "label": "player-ground",
+                "frame": 10322
+            },
+            {
+                "label": "player-ground",
+                "frame": 10798
+            },
+            {
+                "label": "player-ground",
+                "frame": 10805
+            },
+            {
+                "label": "player-ground",
+                "frame": 11478
+            },
+            {
+                "label": "player-ground",
+                "frame": 11798
+            },
+            {
+                "label": "player-ground",
+                "frame": 12017
+            },
+            {
+                "label": "player-ground",
+                "frame": 12173
+            },
+            {
+                "label": "player-ground",
+                "frame": 12723
+            },
+            {
+                "label": "player-ground",
+                "frame": 12739
+            },
+            {
+                "label": "player-ground",
+                "frame": 12823
+            },
+            {
+                "label": "player-ground",
+                "frame": 13033
+            },
+            {
+                "label": "player-ground",
+                "frame": 13248
+            },
+            {
+                "label": "player-ground",
+                "frame": 13394
+            },
+            {
+                "label": "player-ground",
+                "frame": 13688
+            },
+            {
+                "label": "player-ground",
+                "frame": 13815
+            },
+            {
+                "label": "player-ground",
+                "frame": 13879
+            },
+            {
+                "label": "player-ground",
+                "frame": 14225
+            },
+            {
+                "label": "player-ground",
+                "frame": 14375
+            },
+            {
+                "label": "player-ground",
+                "frame": 14590
+            },
+            {
+                "label": "player-ground",
+                "frame": 14703
+            },
+            {
+                "label": "player-ground",
+                "frame": 15013
+            },
+            {
+                "label": "player-ground",
+                "frame": 15080
+            },
+            {
+                "label": "player-ground",
+                "frame": 15531
+            },
+            {
+                "label": "player-ground",
+                "frame": 15575
+            },
+            {
+                "label": "player-ground",
+                "frame": 15717
+            },
+            {
+                "label": "player-ground",
+                "frame": 15818
+            },
+            {
+                "label": "player-ground",
+                "frame": 16038
+            },
+            {
+                "label": "player-ground",
+                "frame": 16119
+            },
+            {
+                "label": "player-ground",
+                "frame": 16392
+            },
+            {
+                "label": "player-ground",
+                "frame": 16496
+            },
+            {
+                "label": "player-ground",
+                "frame": 16635
+            },
+            {
+                "label": "player-ground",
+                "frame": 17049
+            },
+            {
+                "label": "player-player",
+                "frame": 17325
+            },
+            {
+                "label": "player-ground",
+                "frame": 17346
+            },
+            {
+                "label": "player-ground",
+                "frame": 17387
+            },
+            {
+                "label": "player-ground",
+                "frame": 17390
+            },
+            {
+                "label": "player-ground",
+                "frame": 17586
+            },
+            {
+                "label": "player-ground",
+                "frame": 17757
+            },
+            {
+                "label": "player-ground",
+                "frame": 17884
+            },
+            {
+                "label": "player-ground",
+                "frame": 18063
+            },
+            {
+                "label": "player-ground",
+                "frame": 18475
+            },
+            {
+                "label": "player-ground",
+                "frame": 18589
+            },
+            {
+                "label": "player-ground",
+                "frame": 18644
+            },
+            {
+                "label": "player-ground",
+                "frame": 18898
+            },
+            {
+                "label": "player-ground",
+                "frame": 18946
+            },
+            {
+                "label": "player-ground",
+                "frame": 19219
+            },
+            {
+                "label": "player-player",
+                "frame": 19986
+            },
+            {
+                "label": "player-ground",
+                "frame": 20005
+            },
+            {
+                "label": "player-ground",
+                "frame": 20039
+            },
+            {
+                "label": "player-ground",
+                "frame": 21009
+            },
+            {
+                "label": "player-ground",
+                "frame": 21679
+            },
+            {
+                "label": "player-ground",
+                "frame": 21698
+            },
+            {
+                "label": "player-ground",
+                "frame": 21699
+            },
+            {
+                "label": "player-ground",
+                "frame": 21912
+            },
+            {
+                "label": "player-ground",
+                "frame": 22122
+            },
+            {
+                "label": "player-ground",
+                "frame": 22123
+            },
+            {
+                "label": "player-ground",
+                "frame": 22285
+            },
+            {
+                "label": "player-ground",
+                "frame": 22365
+            },
+            {
+                "label": "player-ground",
+                "frame": 22688
+            },
+            {
+                "label": "player-ground",
+                "frame": 22976
+            },
+            {
+                "label": "player-ground",
+                "frame": 23452
+            },
+            {
+                "label": "player-ground",
+                "frame": 23880
+            },
+            {
+                "label": "player-ground",
+                "frame": 24107
+            },
+            {
+                "label": "player-ground",
+                "frame": 24554
+            },
+            {
+                "label": "player-player",
+                "frame": 24607
+            },
+            {
+                "label": "player-ground",
+                "frame": 24621
+            },
+            {
+                "label": "player-ground",
+                "frame": 24653
+            },
+            {
+                "label": "player-ground",
+                "frame": 24891
+            },
+            {
+                "label": "player-ground",
+                "frame": 25311
+            },
+            {
+                "label": "player-ground",
+                "frame": 25758
+            },
+            {
+                "label": "player-ground",
+                "frame": 25830
+            },
+            {
+                "label": "player-ground",
+                "frame": 25878
+            },
+            {
+                "label": "player-player",
+                "frame": 26137
+            },
+            {
+                "label": "player-ground",
+                "frame": 26153
+            },
+            {
+                "label": "player-ground",
+                "frame": 26166
+            },
+            {
+                "label": "player-ground",
+                "frame": 26672
+            },
+            {
+                "label": "player-ground",
+                "frame": 26812
+            },
+            {
+                "label": "player-ground",
+                "frame": 26818
+            },
+            {
+                "label": "player-ground",
+                "frame": 26919
+            },
+            {
+                "label": "player-ground",
+                "frame": 27188
+            },
+            {
+                "label": "player-ground",
+                "frame": 27463
+            },
+            {
+                "label": "player-ground",
+                "frame": 27585
+            },
+            {
+                "label": "player-ground",
+                "frame": 27600
+            },
+            {
+                "label": "player-player",
+                "frame": 27800
+            },
+            {
+                "label": "player-ground",
+                "frame": 27831
+            },
+            {
+                "label": "player-player",
+                "frame": 27997
+            },
+            {
+                "label": "player-ground",
+                "frame": 28018
+            },
+            {
+                "label": "player-ground",
+                "frame": 28039
+            },
+            {
+                "label": "player-player",
+                "frame": 28100
+            },
+            {
+                "label": "player-ground",
+                "frame": 28119
+            },
+            {
+                "label": "player-ground",
+                "frame": 28137
+            },
+            {
+                "label": "player-ground",
+                "frame": 28203
+            },
+            {
+                "label": "player-ground",
+                "frame": 28474
+            },
+            {
+                "label": "player-ground",
+                "frame": 28810
+            },
+            {
+                "label": "player-ground",
+                "frame": 28999
+            },
+            {
+                "label": "player-ground",
+                "frame": 29103
+            },
+            {
+                "label": "player-ground",
+                "frame": 29152
+            },
+            {
+                "label": "player-ground",
+                "frame": 29162
+            },
+            {
+                "label": "player-ground",
+                "frame": 29403
+            },
+            {
+                "label": "player-ground",
+                "frame": 29600
+            },
+            {
+                "label": "player-ground",
+                "frame": 29759
+            },
+            {
+                "label": "player-ground",
+                "frame": 29938
+            },
+            {
+                "label": "player-ground",
+                "frame": 30874
+            },
+            {
+                "label": "player-ground",
+                "frame": 31328
+            },
+            {
+                "label": "player-ground",
+                "frame": 31338
+            },
+            {
+                "label": "player-ground",
+                "frame": 31609
+            },
+            {
+                "label": "player-ground",
+                "frame": 31649
+            },
+            {
+                "label": "player-ground",
+                "frame": 31799
+            },
+            {
+                "label": "player-ground",
+                "frame": 31955
+            },
+            {
+                "label": "player-ground",
+                "frame": 32478
+            },
+            {
+                "label": "player-ground",
+                "frame": 32557
+            },
+            {
+                "label": "player-player",
+                "frame": 32671
+            },
+            {
+                "label": "player-ground",
+                "frame": 32783
+            },
+            {
+                "label": "player-ground",
+                "frame": 32819
+            },
+            {
+                "label": "player-ground",
+                "frame": 32929
+            },
+            {
+                "label": "player-ground",
+                "frame": 33001
+            },
+            {
+                "label": "player-ground",
+                "frame": 33038
+            },
+            {
+                "label": "player-ground",
+                "frame": 33172
+            },
+            {
+                "label": "player-ground",
+                "frame": 33510
+            },
+            {
+                "label": "player-ground",
+                "frame": 33554
+            },
+            {
+                "label": "player-ground",
+                "frame": 34116
+            },
+            {
+                "label": "player-ground",
+                "frame": 34171
+            },
+            {
+                "label": "player-ground",
+                "frame": 34378
+            },
+            {
+                "label": "player-ground",
+                "frame": 34470
+            },
+            {
+                "label": "player-ground",
+                "frame": 34825
+            },
+            {
+                "label": "player-ground",
+                "frame": 35071
+            },
+            {
+                "label": "player-ground",
+                "frame": 35379
+            },
+            {
+                "label": "player-ground",
+                "frame": 35418
+            },
+            {
+                "label": "player-ground",
+                "frame": 35465
+            },
+            {
+                "label": "player-ground",
+                "frame": 35905
+            },
+            {
+                "label": "player-ground",
+                "frame": 35992
+            },
+            {
+                "label": "player-ground",
+                "frame": 36290
+            },
+            {
+                "label": "player-ground",
+                "frame": 36572
+            },
+            {
+                "label": "player-ground",
+                "frame": 36634
+            },
+            {
+                "label": "player-ground",
+                "frame": 36777
+            },
+            {
+                "label": "player-ground",
+                "frame": 36960
+            },
+            {
+                "label": "player-ground",
+                "frame": 37118
+            },
+            {
+                "label": "player-ground",
+                "frame": 37290
+            },
+            {
+                "label": "player-ground",
+                "frame": 37323
+            },
+            {
+                "label": "player-ground",
+                "frame": 37347
+            },
+            {
+                "label": "player-ground",
+                "frame": 37536
+            },
+            {
+                "label": "player-ground",
+                "frame": 37654
+            },
+            {
+                "label": "player-ground",
+                "frame": 37780
+            },
+            {
+                "label": "player-ground",
+                "frame": 37923
+            },
+            {
+                "label": "player-ground",
+                "frame": 38086
+            },
+            {
+                "label": "player-ground",
+                "frame": 38283
+            },
+            {
+                "label": "player-ground",
+                "frame": 38451
+            },
+            {
+                "label": "player-ground",
+                "frame": 38704
+            },
+            {
+                "label": "player-ground",
+                "frame": 38709
+            },
+            {
+                "label": "player-ground",
+                "frame": 38737
+            },
+            {
+                "label": "player-ground",
+                "frame": 39058
+            },
+            {
+                "label": "player-ground",
+                "frame": 39596
+            },
+            {
+                "label": "player-ground",
+                "frame": 39686
+            },
+            {
+                "label": "player-ground",
+                "frame": 40144
+            },
+            {
+                "label": "player-ground",
+                "frame": 40295
+            },
+            {
+                "label": "player-ground",
+                "frame": 40322
+            },
+            {
+                "label": "player-ground",
+                "frame": 40520
+            },
+            {
+                "label": "player-ground",
+                "frame": 40977
+            },
+            {
+                "label": "player-ground",
+                "frame": 41047
+            },
+            {
+                "label": "player-ground",
+                "frame": 41188
+            },
+            {
+                "label": "player-ground",
+                "frame": 41192
+            },
+            {
+                "label": "player-ground",
+                "frame": 41375
+            },
+            {
+                "label": "player-ground",
+                "frame": 41406
+            },
+            {
+                "label": "player-ground",
+                "frame": 41760
+            },
+            {
+                "label": "player-ground",
+                "frame": 42173
+            },
+            {
+                "label": "player-ground",
+                "frame": 42186
+            },
+            {
+                "label": "player-ground",
+                "frame": 42272
+            },
+            {
+                "label": "player-ground",
+                "frame": 42328
+            },
+            {
+                "label": "player-ground",
+                "frame": 42623
+            },
+            {
+                "label": "player-ground",
+                "frame": 42719
+            },
+            {
+                "label": "player-ground",
+                "frame": 43102
+            },
+            {
+                "label": "player-ground",
+                "frame": 43143
+            },
+            {
+                "label": "player-ground",
+                "frame": 43340
+            },
+            {
+                "label": "player-ground",
+                "frame": 43609
+            },
+            {
+                "label": "player-ground",
+                "frame": 43630
+            },
+            {
+                "label": "player-player",
+                "frame": 44102
+            },
+            {
+                "label": "player-ground",
+                "frame": 44105
+            },
+            {
+                "label": "player-ground",
+                "frame": 44119
+            },
+            {
+                "label": "player-ground",
+                "frame": 44263
+            },
+            {
+                "label": "player-ground",
+                "frame": 44351
+            },
+            {
+                "label": "player-ground",
+                "frame": 44768
+            },
+            {
+                "label": "player-ground",
+                "frame": 44832
+            },
+            {
+                "label": "player-ground",
+                "frame": 44839
+            },
+            {
+                "label": "player-ground",
+                "frame": 45020
+            },
+            {
+                "label": "player-ground",
+                "frame": 45218
+            },
+            {
+                "label": "player-ground",
+                "frame": 45566
+            },
+            {
+                "label": "player-ground",
+                "frame": 45693
+            },
+            {
+                "label": "player-ground",
+                "frame": 45732
+            },
+            {
+                "label": "player-ground",
+                "frame": 45927
+            },
+            {
+                "label": "player-ground",
+                "frame": 46133
+            },
+            {
+                "label": "player-ground",
+                "frame": 46441
+            },
+            {
+                "label": "player-ground",
+                "frame": 46743
+            },
+            {
+                "label": "player-ground",
+                "frame": 46975
+            },
+            {
+                "label": "player-ground",
+                "frame": 47050
+            },
+            {
+                "label": "player-ground",
+                "frame": 47266
+            },
+            {
+                "label": "player-ground",
+                "frame": 47888
+            },
+            {
+                "label": "player-ground",
+                "frame": 48150
+            },
+            {
+                "label": "player-ground",
+                "frame": 48185
+            },
+            {
+                "label": "player-ground",
+                "frame": 48426
+            },
+            {
+                "label": "player-ground",
+                "frame": 48529
+            },
+            {
+                "label": "player-ground",
+                "frame": 48684
+            },
+            {
+                "label": "player-ground",
+                "frame": 48981
+            },
+            {
+                "label": "player-ground",
+                "frame": 49084
+            },
+            {
+                "label": "player-ground",
+                "frame": 49370
+            },
+            {
+                "label": "player-player",
+                "frame": 49707
+            },
+            {
+                "label": "player-ground",
+                "frame": 49751
+            },
+            {
+                "label": "player-ground",
+                "frame": 49978
+            },
+            {
+                "label": "player-ground",
+                "frame": 50747
+            },
+            {
+                "label": "player-ground",
+                "frame": 50996
+            },
+            {
+                "label": "player-ground",
+                "frame": 51844
+            },
+            {
+                "label": "player-ground",
+                "frame": 51942
+            },
+            {
+                "label": "player-ground",
+                "frame": 51961
+            },
+            {
+                "label": "player-ground",
+                "frame": 52322
+            },
+            {
+                "label": "player-ground",
+                "frame": 52483
+            },
+            {
+                "label": "player-ground",
+                "frame": 53123
+            },
+            {
+                "label": "player-ground",
+                "frame": 53710
+            },
+            {
+                "label": "player-ground",
+                "frame": 53836
+            },
+            {
+                "label": "player-ground",
+                "frame": 53973
+            },
+            {
+                "label": "player-ground",
+                "frame": 54181
+            },
+            {
+                "label": "player-ground",
+                "frame": 54599
+            },
+            {
+                "label": "player-ground",
+                "frame": 55285
+            },
+            {
+                "label": "player-ground",
+                "frame": 55383
+            },
+            {
+                "label": "player-ground",
+                "frame": 55534
+            },
+            {
+                "label": "player-ground",
+                "frame": 55766
+            },
+            {
+                "label": "player-ground",
+                "frame": 55788
+            },
+            {
+                "label": "player-ground",
+                "frame": 55825
+            },
+            {
+                "label": "player-ground",
+                "frame": 55884
+            },
+            {
+                "label": "player-ground",
+                "frame": 56054
+            },
+            {
+                "label": "player-ground",
+                "frame": 56515
+            },
+            {
+                "label": "player-ground",
+                "frame": 58052
+            },
+            {
+                "label": "player-ground",
+                "frame": 58183
+            },
+            {
+                "label": "player-ground",
+                "frame": 59984
+            },
+            {
+                "label": "player-ground",
+                "frame": 60571
+            },
+            {
+                "label": "player-ground",
+                "frame": 61004
+            },
+            {
+                "label": "player-ground",
+                "frame": 61083
+            },
+            {
+                "label": "player-ground",
+                "frame": 61216
+            },
+            {
+                "label": "player-ground",
+                "frame": 61683
+            },
+            {
+                "label": "player-ground",
+                "frame": 62619
+            },
+            {
+                "label": "player-ground",
+                "frame": 62790
+            },
+            {
+                "label": "player-ground",
+                "frame": 63515
+            },
+            {
+                "label": "player-ground",
+                "frame": 63864
+            },
+            {
+                "label": "player-ground",
+                "frame": 64019
+            },
+            {
+                "label": "player-ground",
+                "frame": 64026
+            },
+            {
+                "label": "player-ground",
+                "frame": 64340
+            },
+            {
+                "label": "player-ground",
+                "frame": 64560
+            },
+            {
+                "label": "player-ground",
+                "frame": 64664
+            },
+            {
+                "label": "player-ground",
+                "frame": 64674
+            },
+            {
+                "label": "player-ground",
+                "frame": 64943
+            },
+            {
+                "label": "player-ground",
+                "frame": 65408
+            },
+            {
+                "label": "player-ground",
+                "frame": 65555
+            },
+            {
+                "label": "player-ground",
+                "frame": 65855
+            },
+            {
+                "label": "player-ground",
+                "frame": 65881
+            },
+            {
+                "label": "player-ground",
+                "frame": 66315
+            },
+            {
+                "label": "player-ground",
+                "frame": 66706
+            },
+            {
+                "label": "player-ground",
+                "frame": 68011
+            },
+            {
+                "label": "player-ground",
+                "frame": 68175
+            },
+            {
+                "label": "player-ground",
+                "frame": 68194
+            }
+        ],
+        "views": [
+            {
+                "video": "Ice_Skating/Ice Skating Jan 14 2024 Camera 2 D",
+                "is_ref": true,
+                "_fps": 29.999539823862104,
+                "offset": 0.0
+            },
+            {
+                "video": "Ice_Skating/Ice Skating Jan 14 2024 Camera 1 D",
+                "is_ref": false,
+                "_fps": 29.96144639773976,
+                "offset": 212.962
+            }
+        ]
+    },
+    {
+        "video": "Ice_Skating/Ice Skating Dec 2 2023 Camera 1 A",
+        "num_frames": 71431,
+        "fps": 29.98939910784571,
+        "events": [
+            {
+                "label": "player-ground",
+                "frame": 6731
+            },
+            {
+                "label": "player-ground",
+                "frame": 7239
+            },
+            {
+                "label": "player-ground",
+                "frame": 7312
+            },
+            {
+                "label": "player-ground",
+                "frame": 7651
+            },
+            {
+                "label": "player-ground",
+                "frame": 9073
+            },
+            {
+                "label": "player-ground",
+                "frame": 9413
+            },
+            {
+                "label": "player-ground",
+                "frame": 10158
+            },
+            {
+                "label": "player-player",
+                "frame": 11828
+            },
+            {
+                "label": "player-player",
+                "frame": 13006
+            },
+            {
+                "label": "player-ground",
+                "frame": 13006
+            },
+            {
+                "label": "player-ground",
+                "frame": 14134
+            },
+            {
+                "label": "player-ground",
+                "frame": 15607
+            },
+            {
+                "label": "player-ground",
+                "frame": 15790
+            },
+            {
+                "label": "player-ground",
+                "frame": 15814
+            },
+            {
+                "label": "player-ground",
+                "frame": 15840
+            },
+            {
+                "label": "player-player",
+                "frame": 16536
+            },
+            {
+                "label": "player-ground",
+                "frame": 16820
+            },
+            {
+                "label": "player-ground",
+                "frame": 17142
+            },
+            {
+                "label": "player-ground",
+                "frame": 18701
+            },
+            {
+                "label": "player-ground",
+                "frame": 18929
+            },
+            {
+                "label": "player-ground",
+                "frame": 18989
+            },
+            {
+                "label": "player-ground",
+                "frame": 19170
+            },
+            {
+                "label": "player-player",
+                "frame": 19830
+            },
+            {
+                "label": "player-ground",
+                "frame": 19832
+            },
+            {
+                "label": "player-player",
+                "frame": 20681
+            },
+            {
+                "label": "player-ground",
+                "frame": 21052
+            },
+            {
+                "label": "player-ground",
+                "frame": 21077
+            },
+            {
+                "label": "player-ground",
+                "frame": 21348
+            },
+            {
+                "label": "player-ground",
+                "frame": 21430
+            },
+            {
+                "label": "player-ground",
+                "frame": 21938
+            },
+            {
+                "label": "player-ground",
+                "frame": 22099
+            },
+            {
+                "label": "player-ground",
+                "frame": 22296
+            },
+            {
+                "label": "player-ground",
+                "frame": 22785
+            },
+            {
+                "label": "player-ground",
+                "frame": 22950
+            },
+            {
+                "label": "player-ground",
+                "frame": 23426
+            },
+            {
+                "label": "player-ground",
+                "frame": 23881
+            },
+            {
+                "label": "player-ground",
+                "frame": 23948
+            },
+            {
+                "label": "player-ground",
+                "frame": 24086
+            },
+            {
+                "label": "player-ground",
+                "frame": 24193
+            },
+            {
+                "label": "player-ground",
+                "frame": 24633
+            },
+            {
+                "label": "player-ground",
+                "frame": 24637
+            },
+            {
+                "label": "player-ground",
+                "frame": 24681
+            },
+            {
+                "label": "player-ground",
+                "frame": 24749
+            },
+            {
+                "label": "player-ground",
+                "frame": 26105
+            },
+            {
+                "label": "player-ground",
+                "frame": 26226
+            },
+            {
+                "label": "player-ground",
+                "frame": 26245
+            },
+            {
+                "label": "player-ground",
+                "frame": 28154
+            },
+            {
+                "label": "player-ground",
+                "frame": 28529
+            },
+            {
+                "label": "player-ground",
+                "frame": 28759
+            },
+            {
+                "label": "player-ground",
+                "frame": 29228
+            },
+            {
+                "label": "player-ground",
+                "frame": 29268
+            },
+            {
+                "label": "player-ground",
+                "frame": 29553
+            },
+            {
+                "label": "player-ground",
+                "frame": 29560
+            },
+            {
+                "label": "player-ground",
+                "frame": 29859
+            },
+            {
+                "label": "player-ground",
+                "frame": 29895
+            },
+            {
+                "label": "player-ground",
+                "frame": 30482
+            },
+            {
+                "label": "player-ground",
+                "frame": 30680
+            },
+            {
+                "label": "player-ground",
+                "frame": 31074
+            },
+            {
+                "label": "player-ground",
+                "frame": 31169
+            },
+            {
+                "label": "player-ground",
+                "frame": 31406
+            },
+            {
+                "label": "player-ground",
+                "frame": 31583
+            },
+            {
+                "label": "player-ground",
+                "frame": 31782
+            },
+            {
+                "label": "player-ground",
+                "frame": 31931
+            },
+            {
+                "label": "player-ground",
+                "frame": 32339
+            },
+            {
+                "label": "player-ground",
+                "frame": 32615
+            },
+            {
+                "label": "player-ground",
+                "frame": 33014
+            },
+            {
+                "label": "player-ground",
+                "frame": 33018
+            },
+            {
+                "label": "player-ground",
+                "frame": 33219
+            },
+            {
+                "label": "player-ground",
+                "frame": 33672
+            },
+            {
+                "label": "player-ground",
+                "frame": 33677
+            },
+            {
+                "label": "player-ground",
+                "frame": 33888
+            },
+            {
+                "label": "player-ground",
+                "frame": 34332
+            },
+            {
+                "label": "player-player",
+                "frame": 35003
+            },
+            {
+                "label": "player-ground",
+                "frame": 35020
+            },
+            {
+                "label": "player-ground",
+                "frame": 35701
+            },
+            {
+                "label": "player-ground",
+                "frame": 35789
+            },
+            {
+                "label": "player-ground",
+                "frame": 36425
+            },
+            {
+                "label": "player-ground",
+                "frame": 36758
+            },
+            {
+                "label": "player-ground",
+                "frame": 37179
+            },
+            {
+                "label": "player-ground",
+                "frame": 37542
+            },
+            {
+                "label": "player-ground",
+                "frame": 37699
+            },
+            {
+                "label": "player-ground",
+                "frame": 38397
+            },
+            {
+                "label": "player-ground",
+                "frame": 39410
+            },
+            {
+                "label": "player-ground",
+                "frame": 39480
+            },
+            {
+                "label": "player-ground",
+                "frame": 39642
+            },
+            {
+                "label": "player-ground",
+                "frame": 40141
+            },
+            {
+                "label": "player-ground",
+                "frame": 40232
+            },
+            {
+                "label": "player-ground",
+                "frame": 42787
+            },
+            {
+                "label": "player-ground",
+                "frame": 43061
+            },
+            {
+                "label": "player-ground",
+                "frame": 43794
+            },
+            {
+                "label": "player-ground",
+                "frame": 44011
+            },
+            {
+                "label": "player-player",
+                "frame": 44506
+            },
+            {
+                "label": "player-ground",
+                "frame": 44521
+            },
+            {
+                "label": "player-ground",
+                "frame": 44528
+            },
+            {
+                "label": "player-ground",
+                "frame": 44888
+            },
+            {
+                "label": "player-ground",
+                "frame": 45160
+            },
+            {
+                "label": "player-ground",
+                "frame": 45676
+            },
+            {
+                "label": "player-ground",
+                "frame": 45890
+            },
+            {
+                "label": "player-ground",
+                "frame": 45907
+            },
+            {
+                "label": "player-ground",
+                "frame": 45993
+            },
+            {
+                "label": "player-ground",
+                "frame": 46111
+            },
+            {
+                "label": "player-ground",
+                "frame": 46422
+            },
+            {
+                "label": "player-ground",
+                "frame": 46435
+            },
+            {
+                "label": "player-ground",
+                "frame": 46774
+            },
+            {
+                "label": "player-ground",
+                "frame": 47074
+            },
+            {
+                "label": "player-ground",
+                "frame": 47665
+            },
+            {
+                "label": "player-ground",
+                "frame": 47692
+            },
+            {
+                "label": "player-ground",
+                "frame": 47913
+            },
+            {
+                "label": "player-ground",
+                "frame": 48470
+            },
+            {
+                "label": "player-ground",
+                "frame": 48536
+            },
+            {
+                "label": "player-ground",
+                "frame": 48613
+            },
+            {
+                "label": "player-ground",
+                "frame": 48899
+            },
+            {
+                "label": "player-ground",
+                "frame": 49052
+            },
+            {
+                "label": "player-ground",
+                "frame": 49054
+            },
+            {
+                "label": "player-ground",
+                "frame": 50005
+            },
+            {
+                "label": "player-ground",
+                "frame": 50650
+            },
+            {
+                "label": "player-ground",
+                "frame": 51013
+            },
+            {
+                "label": "player-ground",
+                "frame": 51501
+            },
+            {
+                "label": "player-ground",
+                "frame": 51773
+            },
+            {
+                "label": "player-ground",
+                "frame": 52108
+            },
+            {
+                "label": "player-ground",
+                "frame": 52359
+            },
+            {
+                "label": "player-ground",
+                "frame": 52580
+            },
+            {
+                "label": "player-ground",
+                "frame": 53411
+            },
+            {
+                "label": "player-ground",
+                "frame": 53511
+            },
+            {
+                "label": "player-ground",
+                "frame": 53631
+            },
+            {
+                "label": "player-ground",
+                "frame": 54114
+            },
+            {
+                "label": "player-ground",
+                "frame": 54758
+            },
+            {
+                "label": "player-ground",
+                "frame": 54888
+            },
+            {
+                "label": "player-ground",
+                "frame": 55022
+            },
+            {
+                "label": "player-ground",
+                "frame": 55271
+            },
+            {
+                "label": "player-ground",
+                "frame": 55825
+            },
+            {
+                "label": "player-ground",
+                "frame": 56108
+            },
+            {
+                "label": "player-ground",
+                "frame": 56206
+            },
+            {
+                "label": "player-ground",
+                "frame": 56301
+            },
+            {
+                "label": "player-ground",
+                "frame": 56354
+            },
+            {
+                "label": "player-ground",
+                "frame": 56605
+            },
+            {
+                "label": "player-ground",
+                "frame": 57323
+            },
+            {
+                "label": "player-ground",
+                "frame": 57600
+            },
+            {
+                "label": "player-ground",
+                "frame": 57809
+            },
+            {
+                "label": "player-ground",
+                "frame": 57869
+            },
+            {
+                "label": "player-ground",
+                "frame": 58142
+            },
+            {
+                "label": "player-ground",
+                "frame": 59555
+            },
+            {
+                "label": "player-ground",
+                "frame": 60046
+            },
+            {
+                "label": "player-ground",
+                "frame": 60136
+            },
+            {
+                "label": "player-ground",
+                "frame": 60303
+            },
+            {
+                "label": "player-ground",
+                "frame": 60704
+            },
+            {
+                "label": "player-ground",
+                "frame": 60770
+            },
+            {
+                "label": "player-ground",
+                "frame": 60813
+            },
+            {
+                "label": "player-ground",
+                "frame": 62306
+            },
+            {
+                "label": "player-ground",
+                "frame": 62825
+            },
+            {
+                "label": "player-ground",
+                "frame": 63047
+            },
+            {
+                "label": "player-ground",
+                "frame": 63376
+            },
+            {
+                "label": "player-ground",
+                "frame": 63462
+            },
+            {
+                "label": "player-ground",
+                "frame": 64751
+            },
+            {
+                "label": "player-ground",
+                "frame": 65030
+            },
+            {
+                "label": "player-ground",
+                "frame": 65386
+            },
+            {
+                "label": "player-ground",
+                "frame": 65946
+            },
+            {
+                "label": "player-ground",
+                "frame": 65954
+            },
+            {
+                "label": "player-ground",
+                "frame": 66582
+            },
+            {
+                "label": "player-ground",
+                "frame": 67395
+            },
+            {
+                "label": "player-ground",
+                "frame": 67830
+            },
+            {
+                "label": "player-ground",
+                "frame": 68033
+            },
+            {
+                "label": "player-ground",
+                "frame": 68970
+            },
+            {
+                "label": "player-ground",
+                "frame": 69681
+            },
+            {
+                "label": "player-ground",
+                "frame": 69847
+            },
+            {
+                "label": "player-ground",
+                "frame": 69963
+            },
+            {
+                "label": "player-ground",
+                "frame": 70390
+            },
+            {
+                "label": "player-ground",
+                "frame": 70486
+            },
+            {
+                "label": "player-ground",
+                "frame": 70906
+            }
+        ],
+        "views": [
+            {
+                "video": "Ice_Skating/Ice Skating Dec 2 2023 Camera 1 A",
+                "is_ref": true,
+                "_fps": 29.98939910784571,
+                "offset": 0.0
+            },
+            {
+                "video": "Ice_Skating/Ice Skating Dec 2 2023 Camera 2 A",
+                "is_ref": false,
+                "_fps": 29.966512433400386,
+                "offset": -201.744
+            }
+        ]
+    }
+]

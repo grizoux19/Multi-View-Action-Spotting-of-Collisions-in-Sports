@@ -1,0 +1,19 @@
+2026-05-20 10:48:24,489 INFO    MainThread:1251801 [wandb_setup.py:_flush():81] Current SDK version is 0.26.1
+2026-05-20 10:48:24,489 INFO    MainThread:1251801 [wandb_setup.py:_flush():81] Configure stats pid to 1251801
+2026-05-20 10:48:24,489 INFO    MainThread:1251801 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-05-20 10:48:24,490 INFO    MainThread:1251801 [wandb_init.py:setup_run_log_directory():723] Logging user logs to checkpoints/Ontario/Ontario_pose/wandb_logs/wandb/run-20260520_104824-qafmzjnq/logs/debug.log
+2026-05-20 10:48:24,490 INFO    MainThread:1251801 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to checkpoints/Ontario/Ontario_pose/wandb_logs/wandb/run-20260520_104824-qafmzjnq/logs/debug-internal.log
+2026-05-20 10:48:24,490 INFO    MainThread:1251801 [wandb_init.py:init():850] calling init triggers
+2026-05-20 10:48:24,490 INFO    MainThread:1251801 [wandb_init.py:init():855] wandb.init called with sweep_config: {}
+config: {'model': 'Ontario_pose', 'acc_grad_iter': 1, 'seed': 1, 'frame_dir': '', 'save_dir': 'checkpoints/Ontario/Ontario_pose', 'store_dir': 'store/Ontario', 'store_mode': 'load', 'batch_size': 8, 'clip_len': 100, 'crop_dim': None, 'dataset': 'ontario', 'radi_displacement': 2, 'epoch_num_frames': 50000, 'feature_arch': 'stgcn', 'learning_rate': 0.0008, 'mixup': False, 'modality': 'pose', 'num_classes': 2, 'num_epochs': 50, 'warm_up_epochs': 3, 'start_val_epoch': 25, 'temporal_arch': 'ed_sgp_mixer', 'n_layers': 2, 'sgp_ks': 9, 'sgp_r': 4, 'only_test': False, 'criterion': 'map', 'num_workers': 8, 'pretrain': None, 'pose_dir': '/globalsc/ulg/INTELSIG/cvermey/pose', 'max_players': 30, 'num_joints': 17, 'pose_in_channels': 2, 'gcn_layers': 4, 'gcn_base_channels': 64, 'gcn_out_channels': 256, 'pool_mode': 'max', 'multiview': True, 'depth_dir': '/globalsc/ulg/INTELSIG/cvermey/mean_depths', 'video_width': 1920, 'video_height': 1080, 'inter_player_threshold': 1.5, 'bg_ratio': 0.1, 'fg_weight': 5, '_wandb': {}}
+2026-05-20 10:48:24,490 INFO    MainThread:1251801 [wandb_init.py:init():898] starting backend
+2026-05-20 10:48:24,929 INFO    MainThread:1251801 [wandb_init.py:init():913] sending inform_init request
+2026-05-20 10:48:25,649 INFO    MainThread:1251801 [wandb_init.py:init():918] backend started and connected
+2026-05-20 10:48:25,650 INFO    MainThread:1251801 [wandb_init.py:init():988] updated telemetry
+2026-05-20 10:48:25,672 INFO    MainThread:1251801 [wandb_init.py:init():1011] communicating run to backend with 90.0 second timeout
+2026-05-20 10:48:26,897 INFO    MainThread:1251801 [wandb_init.py:init():1056] starting run threads in backend
+2026-05-20 10:48:26,968 INFO    MainThread:1251801 [wandb_run.py:_console_start():2554] atexit reg
+2026-05-20 10:48:26,968 INFO    MainThread:1251801 [wandb_run.py:_redirect():2403] redirect: wrap_raw
+2026-05-20 10:48:26,968 INFO    MainThread:1251801 [wandb_run.py:_redirect():2472] Wrapping output streams.
+2026-05-20 10:48:26,968 INFO    MainThread:1251801 [wandb_run.py:_redirect():2495] Redirects installed.
+2026-05-20 10:48:26,971 INFO    MainThread:1251801 [wandb_init.py:init():1094] run started, returning control to user process

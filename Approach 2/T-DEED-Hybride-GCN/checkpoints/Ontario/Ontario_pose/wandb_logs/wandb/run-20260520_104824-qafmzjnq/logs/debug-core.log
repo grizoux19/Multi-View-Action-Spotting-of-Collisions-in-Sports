@@ -1,0 +1,7 @@
+{"time":"2026-05-20T10:48:24.751479397+02:00","level":"INFO","msg":"main: starting server","port-filename":"/localsc/cvermey/1101918/tmpvvo2hoho/port-1251801.txt","pid":1251801,"detached":false,"idle-timeout":600000000000,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-05-20T10:48:24.754913907+02:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":1251801}
+{"time":"2026-05-20T10:48:24.754912405+02:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/localsc/cvermey/1101918/wandb-1251801-1251816-2099675914/socket","Net":"unix"}}
+{"time":"2026-05-20T10:48:24.92897482+02:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-05-20T10:48:24.948622643+02:00","level":"INFO","msg":"handleInformInit: received","streamId":"qafmzjnq","id":"1(@)"}
+{"time":"2026-05-20T10:48:25.649215726+02:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"qafmzjnq","id":"1(@)"}
+{"time":"2026-05-20T10:48:31.975503464+02:00","level":"INFO","msg":"connection: cancelling request","id":"1(@)","requestId":"h266ex8dicuy"}

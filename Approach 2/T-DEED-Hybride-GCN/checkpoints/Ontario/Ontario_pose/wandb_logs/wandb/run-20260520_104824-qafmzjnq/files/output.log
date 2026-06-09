@@ -1,0 +1,34 @@
+wandb: Detected [huggingface_hub.inference] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai
+Dataset size: 500
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITtrain_MV
+data/ontario/train.json : 15 videos, 1040350 frames
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITval_MV
+data/ontario/val.json : 4 videos, 270815 frames
+Datasets have been loaded from previous versions correctly!
+Model params: 7989286
+  STGCN features: 3073058
+  Temporal: 4626176
+  Head: 771
+Using Linear Warmup (3) + Cosine Annealing LR (47)
+START TRAINING EPOCHS
+  0%|          | 0/63 [00:00<?, ?it/s]/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:143: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+
+[STGCN → InterPlayerGCN (thr=1.5)] Encoded vector shape: torch.Size([16, 100, 256])
+[STGCN] Node features (before pool): torch.Size([16, 100, 30, 256])
+[STGCN] Sample depth Z (player 0, frame 0): 48.500m
+[STGCN] Valid players/frame (batch 0): [2, 2, 2, 2, 2, 2, 2, 2, 2, 2]...
+  warnings.warn("Detected call of `lr_scheduler.step()` before `optimizer.step()`. "
+100%|██████████| 63/63 [02:09<00:00,  2.06s/it] 
+100%|██████████| 16/16 [00:34<00:00,  2.14s/it]
+
+[Epoch 0] Train loss: 1.42242 Val loss: 0.81998
+Time train: 2min 9.92sec
+Time val: 0min 34.23sec
+100%|██████████| 63/63 [02:16<00:00,  2.17s/it]
+100%|██████████| 16/16 [00:33<00:00,  2.11s/it]
+[Epoch 1] Train loss: 0.95009 Val loss: 0.80415
+Time train: 2min 16.59sec
+Time val: 0min 33.72sec
+ 95%|█████████▌| 60/63 [02:18<00:02,  1.45it/s]

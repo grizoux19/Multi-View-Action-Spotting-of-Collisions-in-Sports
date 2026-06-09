@@ -1,0 +1,1 @@
+{"_step":32,"losses/train_loss":3.531049612450131e-06,"_wandb":{"runtime":1936},"times/time_train":42.76166582107544,"losses/val_loss":6.332851221202418e-07,"test/mAP@2":0.25641025641025644,"times/time_val":16.223079442977905,"_runtime":1936,"test/mAP@4":0.25641025641025644,"_timestamp":1.7757411270801275e+09,"test/mAP@1":0.25641025641025644}

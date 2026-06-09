@@ -1,0 +1,187 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            tvaddsgh6zjmxft5scao3rpyi7fy2e92:
+                args:
+                    - --model
+                    - Ontario_pose
+                    - --seed
+                    - "1"
+                codePath: train_tdeed.py
+                codePathLocal: train_tdeed.py
+                cpu_count: 32
+                cpu_count_logical: 32
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "67108864"
+                        used: "16384"
+                email: clementvermeylen@gmail.com
+                executable: /opt/conda/envs/monenv/bin/python
+                git:
+                    commit: ec1ad5564f127a6d34a59b5c79c21f8774f7a20b
+                    remote: https://github.com/arturxe2/T-DEED.git
+                gpu: NVIDIA RTX 6000 Ada Generation
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 18176
+                      memoryTotal: "51527024640"
+                      name: NVIDIA RTX 6000 Ada Generation
+                      uuid: GPU-c7a7d07c-c83e-70b4-01e0-d400f2d802a9
+                host: ly-w214
+                memory:
+                    total: "139391651840"
+                os: Linux-5.14.0-503.35.1.el9_5.x86_64-x86_64-with-glibc2.41
+                program: /home/ulg/INTELSIG/cvermey/T-DEED-Hybride/train_tdeed.py
+                python: CPython 3.11.15
+                root: checkpoints/Ontario/Ontario_pose/wandb_logs
+                slurm:
+                    cluster_name: lyra
+                    conf: /var/lib/slurm/slurmd/conf-cache/slurm.conf
+                    cpus_on_node: "8"
+                    cpus_per_task: "8"
+                    gpus_on_node: "1"
+                    gtids: "0"
+                    job_account: ceci
+                    job_cpus_per_node: "8"
+                    job_end_time: "1779348958"
+                    job_gid: "3006550"
+                    job_gpus: "0"
+                    job_id: "1101822"
+                    job_name: tdeed_train
+                    job_nodelist: ly-w214
+                    job_num_nodes: "1"
+                    job_partition: batch
+                    job_qos: normal
+                    job_start_time: "1779262558"
+                    job_uid: "3006550"
+                    job_user: cvermey
+                    jobid: "1101822"
+                    localid: "0"
+                    mem_per_node: "51200"
+                    nnodes: "1"
+                    nodeid: "0"
+                    nodelist: ly-w214
+                    oom_kill_step: "0"
+                    prio_process: "0"
+                    procid: "0"
+                    script_context: prolog_task
+                    submit_dir: /home/users/c/v/cvermey/T-DEED-Hybride
+                    submit_host: lyra-l01
+                    task_pid: "1255176"
+                    tasks_per_node: "1"
+                    topology_addr: ly-w214
+                    topology_addr_pattern: node
+                    tres_per_task: cpu=8
+                startedAt: "2026-05-20T07:36:07.938281Z"
+                writerId: tvaddsgh6zjmxft5scao3rpyi7fy2e92
+        m: []
+        python_version: 3.11.15
+        t:
+            "1":
+                - 1
+                - 41
+                - 49
+                - 63
+            "2":
+                - 1
+                - 41
+                - 49
+                - 63
+            "3":
+                - 13
+                - 16
+            "4": 3.11.15
+            "5": 0.26.1
+            "12": 0.26.1
+            "13": linux-x86_64
+acc_grad_iter:
+    value: 1
+batch_size:
+    value: 8
+bg_ratio:
+    value: 0.1
+clip_len:
+    value: 100
+criterion:
+    value: map
+crop_dim:
+    value: null
+dataset:
+    value: ontario
+depth_dir:
+    value: /globalsc/ulg/INTELSIG/cvermey/mean_depths
+epoch_num_frames:
+    value: 50000
+feature_arch:
+    value: stgcn
+fg_weight:
+    value: 5
+frame_dir:
+    value: ""
+gcn_base_channels:
+    value: 64
+gcn_layers:
+    value: 4
+gcn_out_channels:
+    value: 256
+inter_player_threshold:
+    value: 1.5
+learning_rate:
+    value: 0.0008
+max_players:
+    value: 30
+mixup:
+    value: false
+modality:
+    value: pose
+model:
+    value: Ontario_pose
+multiview:
+    value: true
+n_layers:
+    value: 2
+num_classes:
+    value: 2
+num_epochs:
+    value: 50
+num_joints:
+    value: 17
+num_workers:
+    value: 8
+only_test:
+    value: false
+pool_mode:
+    value: max
+pose_dir:
+    value: /globalsc/ulg/INTELSIG/cvermey/pose
+pose_in_channels:
+    value: 2
+pretrain:
+    value: null
+radi_displacement:
+    value: 2
+save_dir:
+    value: checkpoints/Ontario/Ontario_pose
+seed:
+    value: 1
+sgp_ks:
+    value: 9
+sgp_r:
+    value: 4
+start_val_epoch:
+    value: 25
+store_dir:
+    value: store/Ontario
+store_mode:
+    value: load
+temporal_arch:
+    value: ed_sgp_mixer
+video_height:
+    value: 1080
+video_width:
+    value: 1920
+warm_up_epochs:
+    value: 3

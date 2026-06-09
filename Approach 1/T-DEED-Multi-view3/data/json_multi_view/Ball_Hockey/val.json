@@ -1,0 +1,283 @@
+[
+    {
+        "video": "Ball Hockey/Ball Hockey Video 2024-03-02, 10 13 42 AM D",
+        "num_frames": 114066,
+        "fps": 29.996949444939233,
+        "events": [
+            {
+                "label": "player-ground",
+                "frame": 2153
+            },
+            {
+                "label": "player-equipment",
+                "frame": 21645
+            },
+            {
+                "label": "player-equipment",
+                "frame": 21753
+            },
+            {
+                "label": "player-equipment",
+                "frame": 28186
+            },
+            {
+                "label": "player-ground",
+                "frame": 42342
+            },
+            {
+                "label": "player-ground",
+                "frame": 45102
+            },
+            {
+                "label": "player-player",
+                "frame": 45822
+            },
+            {
+                "label": "player-ground",
+                "frame": 46102
+            },
+            {
+                "label": "player-ground",
+                "frame": 46731
+            },
+            {
+                "label": "player-player",
+                "frame": 48405
+            },
+            {
+                "label": "player-player",
+                "frame": 49222
+            },
+            {
+                "label": "player-equipment",
+                "frame": 49589
+            },
+            {
+                "label": "player-ground",
+                "frame": 49744
+            },
+            {
+                "label": "player-equipment",
+                "frame": 49746
+            },
+            {
+                "label": "player-ground",
+                "frame": 50188
+            },
+            {
+                "label": "player-ground",
+                "frame": 50766
+            },
+            {
+                "label": "player-equipment",
+                "frame": 53631
+            },
+            {
+                "label": "player-equipment",
+                "frame": 54937
+            },
+            {
+                "label": "player-player",
+                "frame": 55091
+            },
+            {
+                "label": "player-equipment",
+                "frame": 55201
+            },
+            {
+                "label": "player-ground",
+                "frame": 56300
+            },
+            {
+                "label": "player-equipment",
+                "frame": 57240
+            },
+            {
+                "label": "player-ground",
+                "frame": 57918
+            },
+            {
+                "label": "player-ground",
+                "frame": 58837
+            },
+            {
+                "label": "player-equipment",
+                "frame": 59514
+            },
+            {
+                "label": "player-ground",
+                "frame": 61056
+            },
+            {
+                "label": "player-equipment",
+                "frame": 63851
+            },
+            {
+                "label": "player-equipment",
+                "frame": 65140
+            },
+            {
+                "label": "player-ground",
+                "frame": 65730
+            },
+            {
+                "label": "player-equipment",
+                "frame": 66743
+            },
+            {
+                "label": "player-ground",
+                "frame": 68394
+            },
+            {
+                "label": "player-player",
+                "frame": 68575
+            },
+            {
+                "label": "player-equipment",
+                "frame": 68612
+            },
+            {
+                "label": "player-equipment",
+                "frame": 70000
+            },
+            {
+                "label": "player-equipment",
+                "frame": 76159
+            },
+            {
+                "label": "player-equipment",
+                "frame": 76483
+            },
+            {
+                "label": "player-ground",
+                "frame": 76966
+            },
+            {
+                "label": "player-equipment",
+                "frame": 77269
+            },
+            {
+                "label": "player-equipment",
+                "frame": 77344
+            },
+            {
+                "label": "player-ground",
+                "frame": 78732
+            },
+            {
+                "label": "player-player",
+                "frame": 79643
+            },
+            {
+                "label": "player-ground",
+                "frame": 80345
+            },
+            {
+                "label": "player-equipment",
+                "frame": 80667
+            },
+            {
+                "label": "player-ground",
+                "frame": 81923
+            },
+            {
+                "label": "player-ground",
+                "frame": 81927
+            },
+            {
+                "label": "player-equipment",
+                "frame": 83176
+            },
+            {
+                "label": "player-equipment",
+                "frame": 83976
+            },
+            {
+                "label": "player-equipment",
+                "frame": 85396
+            },
+            {
+                "label": "player-equipment",
+                "frame": 85556
+            },
+            {
+                "label": "player-ground",
+                "frame": 85735
+            },
+            {
+                "label": "player-player",
+                "frame": 86315
+            },
+            {
+                "label": "player-ground",
+                "frame": 86479
+            },
+            {
+                "label": "player-ground",
+                "frame": 87107
+            },
+            {
+                "label": "player-equipment",
+                "frame": 87111
+            },
+            {
+                "label": "player-ground",
+                "frame": 89261
+            },
+            {
+                "label": "player-ground",
+                "frame": 89692
+            },
+            {
+                "label": "player-ground",
+                "frame": 91203
+            },
+            {
+                "label": "player-ground",
+                "frame": 91554
+            },
+            {
+                "label": "player-equipment",
+                "frame": 92267
+            },
+            {
+                "label": "player-player",
+                "frame": 93550
+            },
+            {
+                "label": "player-ground",
+                "frame": 98035
+            },
+            {
+                "label": "player-equipment",
+                "frame": 105810
+            },
+            {
+                "label": "player-ground",
+                "frame": 107895
+            },
+            {
+                "label": "player-ground",
+                "frame": 109625
+            },
+            {
+                "label": "player-ground",
+                "frame": 111063
+            }
+        ],
+        "views": [
+            {
+                "video": "Ball Hockey/Ball Hockey Video 2024-03-02, 10 13 42 AM D",
+                "is_ref": true,
+                "_fps": 29.996949444939233,
+                "offset": 0.0
+            },
+            {
+                "video": "Ball Hockey/Ball Hockey Video 2024-03-02, 10 14 36 AM D",
+                "is_ref": false,
+                "_fps": 29.987395717782835,
+                "offset": 58.66
+            }
+        ]
+    }
+]

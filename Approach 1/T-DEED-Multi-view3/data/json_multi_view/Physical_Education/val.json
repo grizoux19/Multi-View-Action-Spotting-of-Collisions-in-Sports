@@ -1,0 +1,25 @@
+[
+    {
+        "video": "Physical_Education/Physical_Education_Gr5_30_May_2024_Camera_2A_converted E",
+        "num_frames": 9602,
+        "fps": 30.0,
+        "events": [
+            {
+                "label": "player-ground",
+                "frame": 4110
+            },
+            {
+                "label": "player-ground",
+                "frame": 5811
+            }
+        ],
+        "views": [
+            {
+                "video": "Physical_Education/Physical_Education_Gr5_30_May_2024_Camera_2A_converted E",
+                "is_ref": true,
+                "_fps": 30.0,
+                "offset": 0.0
+            }
+        ]
+    }
+]

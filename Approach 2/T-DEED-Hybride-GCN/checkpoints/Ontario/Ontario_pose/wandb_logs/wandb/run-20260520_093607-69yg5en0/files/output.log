@@ -1,0 +1,38 @@
+wandb: Detected [huggingface_hub.inference] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai
+Dataset size: 500
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITtrain_MV
+data/ontario/train.json : 15 videos, 1040350 frames
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITval_MV
+data/ontario/val.json : 4 videos, 270815 frames
+Datasets have been loaded from previous versions correctly!
+Model params: 7989286
+  STGCN features: 3073058
+  Temporal: 4626176
+  Head: 771
+Using Linear Warmup (3) + Cosine Annealing LR (47)
+START TRAINING EPOCHS
+  0%|          | 0/63 [01:20<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/train_tdeed.py", line 395, in <module>
+    main(get_args())
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/train_tdeed.py", line 216, in main
+    train_loss = model.epoch(
+                 ^^^^^^^^^^^^
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/model/model.py", line 448, in epoch
+    pred, y = self._model(frame, y=label, inference=inference,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/model/model.py", line 153, in forward
+    return self.forward_pose(x, y, inference, mean_depths=mean_depths)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/model/model.py", line 184, in forward_pose
+    depth_feat = (mean_depths * mask.float()).unsqueeze(-1)       # (B, T, M, 1)
+                  ~~~~~~~~~~~~^~~~~~~~~~~~~~
+RuntimeError: The size of tensor a (8) must match the size of tensor b (16) at non-singleton dimension 0

@@ -1,0 +1,14 @@
+{"time":"2026-05-19T23:45:30.508609376+02:00","level":"INFO","msg":"main: starting server","port-filename":"/localsc/cvermey/1101816/tmpqoh5fb9y/port-2417708.txt","pid":2417708,"detached":false,"idle-timeout":600000000000,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-05-19T23:45:30.511043611+02:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":2417708}
+{"time":"2026-05-19T23:45:30.511039064+02:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/localsc/cvermey/1101816/wandb-2417708-2417724-3841670647/socket","Net":"unix"}}
+{"time":"2026-05-19T23:45:30.527830815+02:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-05-19T23:45:30.534720833+02:00","level":"INFO","msg":"handleInformInit: received","streamId":"hl6p3649","id":"1(@)"}
+{"time":"2026-05-19T23:45:30.78579126+02:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"hl6p3649","id":"1(@)"}
+{"time":"2026-05-19T23:45:31.586040712+02:00","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(@)"}
+{"time":"2026-05-19T23:45:31.58608535+02:00","level":"INFO","msg":"server is shutting down"}
+{"time":"2026-05-19T23:45:31.586084288+02:00","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2026-05-19T23:45:31.586169407+02:00","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2026-05-19T23:45:31.586178472+02:00","level":"INFO","msg":"server: listener closed","addr":{"Name":"/localsc/cvermey/1101816/wandb-2417708-2417724-3841670647/socket","Net":"unix"}}
+{"time":"2026-05-19T23:45:33.306731821+02:00","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(@)"}
+{"time":"2026-05-19T23:45:33.306752133+02:00","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2026-05-19T23:45:33.306774606+02:00","level":"INFO","msg":"server is closed"}

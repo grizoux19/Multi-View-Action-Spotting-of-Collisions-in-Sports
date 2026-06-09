@@ -1,0 +1,161 @@
+wandb: Detected [huggingface_hub.inference] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai
+Dataset size: 500
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITtrain_MV
+data/ontario/train.json : 15 videos, 1040350 frames
+Loaded pose clips from store/Ontario/POSE_LEN100DIS2SPLITval_MV
+data/ontario/val.json : 4 videos, 270815 frames
+Datasets have been loaded from previous versions correctly!
+Model params: 7989286
+  STGCN features: 3073058
+  Temporal: 4626176
+  Head: 771
+Using Linear Warmup (3) + Cosine Annealing LR (47)
+START TRAINING EPOCHS
+  0%|          | 0/63 [00:00<?, ?it/s]/opt/conda/envs/monenv/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:143: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+
+[STGCN → InterPlayerGCN (thr=1.5)] Encoded vector shape: torch.Size([16, 100, 256])
+[STGCN] Node features (before pool): torch.Size([16, 100, 30, 256])
+[STGCN] Sample depth Z (player 0, frame 0): 48.500m
+[STGCN] Valid players/frame (batch 0): [2, 2, 2, 2, 2, 2, 2, 2, 2, 2]...
+  warnings.warn("Detected call of `lr_scheduler.step()` before `optimizer.step()`. "
+100%|██████████| 63/63 [02:09<00:00,  2.06s/it] 
+100%|██████████| 16/16 [00:35<00:00,  2.19s/it]
+
+[Epoch 0] Train loss: 1.42883 Val loss: 0.83926
+Time train: 2min 9.65sec
+Time val: 0min 35.11sec
+100%|██████████| 63/63 [02:15<00:00,  2.15s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+[Epoch 1] Train loss: 0.95661 Val loss: 0.78019
+Time train: 2min 15.27sec
+Time val: 0min 31.24sec
+100%|██████████| 63/63 [02:22<00:00,  2.27s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.92s/it]
+[Epoch 2] Train loss: 0.82693 Val loss: 0.91083
+Time train: 2min 22.87sec
+Time val: 0min 30.77sec
+100%|██████████| 63/63 [02:14<00:00,  2.14s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.94s/it]
+[Epoch 3] Train loss: 0.80483 Val loss: 0.92145
+Time train: 2min 14.94sec
+Time val: 0min 31.1sec
+100%|██████████| 63/63 [02:16<00:00,  2.17s/it] 
+100%|██████████| 16/16 [00:31<00:00,  1.94s/it]
+[Epoch 4] Train loss: 0.75624 Val loss: 0.72293
+Time train: 2min 16.89sec
+Time val: 0min 31.03sec
+100%|██████████| 63/63 [02:19<00:00,  2.22s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.94s/it]
+[Epoch 5] Train loss: 0.75132 Val loss: 0.75442
+Time train: 2min 19.96sec
+Time val: 0min 31.02sec
+100%|██████████| 63/63 [02:27<00:00,  2.34s/it] 
+100%|██████████| 16/16 [00:31<00:00,  1.98s/it]
+[Epoch 6] Train loss: 0.79364 Val loss: 0.78818
+Time train: 2min 27.22sec
+Time val: 0min 31.69sec
+100%|██████████| 63/63 [02:16<00:00,  2.16s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.96s/it]
+[Epoch 7] Train loss: 0.77480 Val loss: 0.77985
+Time train: 2min 16.38sec
+Time val: 0min 31.34sec
+100%|██████████| 63/63 [02:31<00:00,  2.41s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.89s/it]
+[Epoch 8] Train loss: 0.76145 Val loss: 0.77790
+Time train: 2min 31.89sec
+Time val: 0min 30.29sec
+100%|██████████| 63/63 [02:17<00:00,  2.18s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.93s/it]
+[Epoch 9] Train loss: 0.74478 Val loss: 0.83165
+Time train: 2min 17.61sec
+Time val: 0min 30.86sec
+100%|██████████| 63/63 [02:23<00:00,  2.28s/it] 
+100%|██████████| 16/16 [00:30<00:00,  1.94s/it]
+[Epoch 10] Train loss: 0.76855 Val loss: 0.81011
+Time train: 2min 23.48sec
+Time val: 0min 30.99sec
+100%|██████████| 63/63 [02:27<00:00,  2.33s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.94s/it]
+[Epoch 11] Train loss: 0.73864 Val loss: 0.73685
+Time train: 2min 27.06sec
+Time val: 0min 31.09sec
+100%|██████████| 63/63 [02:19<00:00,  2.22s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.96s/it]
+[Epoch 12] Train loss: 0.72942 Val loss: 0.75024
+Time train: 2min 19.9sec
+Time val: 0min 31.43sec
+100%|██████████| 63/63 [02:14<00:00,  2.14s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+[Epoch 13] Train loss: 0.73053 Val loss: 0.80874
+Time train: 2min 14.98sec
+Time val: 0min 31.19sec
+100%|██████████| 63/63 [02:16<00:00,  2.17s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.96s/it]
+[Epoch 14] Train loss: 0.73885 Val loss: 0.77914
+Time train: 2min 16.9sec
+Time val: 0min 31.31sec
+100%|██████████| 63/63 [02:15<00:00,  2.15s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+[Epoch 15] Train loss: 0.76889 Val loss: 0.73005
+Time train: 2min 15.46sec
+Time val: 0min 31.17sec
+100%|██████████| 63/63 [02:18<00:00,  2.20s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.97s/it]
+[Epoch 16] Train loss: 0.74361 Val loss: 0.73574
+Time train: 2min 18.55sec
+Time val: 0min 31.49sec
+100%|██████████| 63/63 [02:15<00:00,  2.15s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.93s/it]
+[Epoch 17] Train loss: 0.72945 Val loss: 0.73186
+Time train: 2min 15.28sec
+Time val: 0min 30.96sec
+100%|██████████| 63/63 [02:08<00:00,  2.04s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.92s/it]
+[Epoch 18] Train loss: 0.71192 Val loss: 0.79026
+Time train: 2min 8.26sec
+Time val: 0min 30.73sec
+100%|██████████| 63/63 [02:16<00:00,  2.17s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.95s/it]
+[Epoch 19] Train loss: 0.74272 Val loss: 0.76268
+Time train: 2min 16.94sec
+Time val: 0min 31.16sec
+100%|██████████| 63/63 [02:29<00:00,  2.38s/it] 
+100%|██████████| 16/16 [00:30<00:00,  1.92s/it]
+[Epoch 20] Train loss: 0.74756 Val loss: 0.81223
+Time train: 2min 29.74sec
+Time val: 0min 30.75sec
+100%|██████████| 63/63 [02:16<00:00,  2.17s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.97s/it]
+[Epoch 21] Train loss: 0.70893 Val loss: 0.74112
+Time train: 2min 16.4sec
+Time val: 0min 31.59sec
+100%|██████████| 63/63 [02:23<00:00,  2.28s/it]
+100%|██████████| 16/16 [00:30<00:00,  1.91s/it]
+[Epoch 22] Train loss: 0.70755 Val loss: 0.70951
+Time train: 2min 23.91sec
+Time val: 0min 30.63sec
+100%|██████████| 63/63 [02:20<00:00,  2.22s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.96s/it]
+[Epoch 23] Train loss: 0.71861 Val loss: 0.79775
+Time train: 2min 20.17sec
+Time val: 0min 31.41sec
+100%|██████████| 63/63 [02:28<00:00,  2.35s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.94s/it]
+[Epoch 24] Train loss: 0.72118 Val loss: 0.73543
+Time train: 2min 28.34sec
+Time val: 0min 31.11sec
+100%|██████████| 63/63 [02:06<00:00,  2.01s/it]
+100%|██████████| 16/16 [00:31<00:00,  1.97s/it]
+  0%|          | 0/678 [00:07<?, ?it/s]
+Loading precomputed depths from /globalsc/ulg/INTELSIG/cvermey/mean_depths/Ball Hockey_Ball Hockey Video 2024-02-24, 8 54 15 AM A_mean_depths.pt
+Traceback (most recent call last):
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/train_tdeed.py", line 395, in <module>
+    main(get_args())
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/train_tdeed.py", line 244, in main
+    val_mAP = evaluate(model, val_data_frames, 'VAL', classes,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ulg/INTELSIG/cvermey/T-DEED-Hybride/util/eval.py", line 334, in evaluate
+    scores[start:end, :] += pred_scores
+ValueError: operands could not be broadcast together with shapes (95,4) (95,3) (95,4)

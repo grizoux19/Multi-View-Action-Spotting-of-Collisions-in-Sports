@@ -1,0 +1,143 @@
+_wandb:
+    value:
+        cli_version: 0.25.1
+        e:
+            4zytjgg47s9hsbx1di0crdutg3ytc5dt:
+                args:
+                    - --model
+                    - Ontario_pose
+                codePath: train_tdeed.py
+                codePathLocal: train_tdeed.py
+                cpu_count: 6
+                cpu_count_logical: 12
+                cudaVersion: "12.6"
+                disk:
+                    /:
+                        total: "255417245696"
+                        used: "240812904448"
+                email: clementvermeylen@gmail.com
+                executable: C:\Users\clement\miniconda3\envs\tdeed\python.exe
+                git:
+                    commit: ec1ad5564f127a6d34a59b5c79c21f8774f7a20b
+                    remote: https://github.com/arturxe2/T-DEED.git
+                gpu: NVIDIA GeForce GTX 1080 Ti
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Pascal
+                      cudaCores: 3584
+                      memoryTotal: "11811160064"
+                      name: NVIDIA GeForce GTX 1080 Ti
+                      uuid: GPU-2205c786-2912-c431-21ed-6751d5f0b305
+                host: DESKTOP-65G6HII
+                memory:
+                    total: "16830951424"
+                os: Windows-10-10.0.19045-SP0
+                program: C:\Users\clement\Desktop\T-DEED\T-DEED\train_tdeed.py
+                python: CPython 3.10.20
+                root: checkpoints/Ontario/Ontario_pose/wandb_logs
+                startedAt: "2026-04-09T12:51:09.223951Z"
+                writerId: 4zytjgg47s9hsbx1di0crdutg3ytc5dt
+        m: []
+        python_version: 3.10.20
+        t:
+            "1":
+                - 1
+                - 41
+                - 49
+                - 63
+            "2":
+                - 1
+                - 41
+                - 49
+                - 63
+            "3":
+                - 13
+                - 16
+            "4": 3.10.20
+            "5": 0.25.1
+            "8":
+                - 3
+            "12": 0.25.1
+            "13": windows-amd64
+acc_grad_iter:
+    value: 1
+batch_size:
+    value: 8
+clip_len:
+    value: 50
+criterion:
+    value: loss
+crop_dim:
+    value: null
+dataset:
+    value: ontario
+depth_dir:
+    value: features/mean_depths.pt
+epoch_num_frames:
+    value: 25000
+feature_arch:
+    value: ctrgcn
+frame_dir:
+    value: ""
+gcn_base_channels:
+    value: 64
+gcn_layers:
+    value: 4
+gcn_out_channels:
+    value: 256
+inter_player_threshold:
+    value: 0.5
+learning_rate:
+    value: 0.001
+max_players:
+    value: 20
+mixup:
+    value: false
+modality:
+    value: pose
+model:
+    value: Ontario_pose
+n_layers:
+    value: 2
+num_classes:
+    value: 3
+num_epochs:
+    value: 30
+num_joints:
+    value: 17
+num_workers:
+    value: 4
+only_test:
+    value: true
+pool_mode:
+    value: max
+pose_dir:
+    value: features
+pose_in_channels:
+    value: 2
+pretrain:
+    value: null
+radi_displacement:
+    value: 0
+save_dir:
+    value: checkpoints/Ontario/Ontario_pose
+seed:
+    value: 1
+sgp_ks:
+    value: 7
+sgp_r:
+    value: 4
+start_val_epoch:
+    value: 10
+store_dir:
+    value: store/Ontario
+store_mode:
+    value: load
+temporal_arch:
+    value: ed_sgp_mixer
+video_height:
+    value: 1080
+video_width:
+    value: 1920
+warm_up_epochs:
+    value: 3

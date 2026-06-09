@@ -1,0 +1,44 @@
+{
+  "os": "Windows-10-10.0.19045-SP0",
+  "python": "CPython 3.10.20",
+  "startedAt": "2026-04-09T12:51:09.223951Z",
+  "args": [
+    "--model",
+    "Ontario_pose"
+  ],
+  "program": "C:\\Users\\clement\\Desktop\\T-DEED\\T-DEED\\train_tdeed.py",
+  "codePath": "train_tdeed.py",
+  "codePathLocal": "train_tdeed.py",
+  "git": {
+    "remote": "https://github.com/arturxe2/T-DEED.git",
+    "commit": "ec1ad5564f127a6d34a59b5c79c21f8774f7a20b"
+  },
+  "email": "clementvermeylen@gmail.com",
+  "root": "checkpoints/Ontario/Ontario_pose/wandb_logs",
+  "host": "DESKTOP-65G6HII",
+  "executable": "C:\\Users\\clement\\miniconda3\\envs\\tdeed\\python.exe",
+  "cpu_count": 6,
+  "cpu_count_logical": 12,
+  "gpu": "NVIDIA GeForce GTX 1080 Ti",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "255417245696",
+      "used": "240812904448"
+    }
+  },
+  "memory": {
+    "total": "16830951424"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce GTX 1080 Ti",
+      "memoryTotal": "11811160064",
+      "cudaCores": 3584,
+      "architecture": "Pascal",
+      "uuid": "GPU-2205c786-2912-c431-21ed-6751d5f0b305"
+    }
+  ],
+  "cudaVersion": "12.6",
+  "writerId": "4zytjgg47s9hsbx1di0crdutg3ytc5dt"
+}
